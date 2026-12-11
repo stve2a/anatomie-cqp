@@ -99,32 +99,30 @@ function Recherche() {
 function PanneauCalques({ onFermer }: { onFermer: () => void }) {
   const { calques: etat, setCalque } = useAtlas()
   return (
-    <div data-tuto="panneau" className="absolute right-3 top-20 z-30 w-[min(92vw,22rem)] rounded-2xl border border-slate-700 bg-slate-900/95 p-4 shadow-2xl backdrop-blur md:top-20">
-      <div className="mb-2 flex items-center justify-between">
+    <div data-tuto="panneau" className="absolute inset-x-0 bottom-0 z-30 flex max-h-[50%] flex-col rounded-t-3xl border-t border-slate-700 bg-slate-900/97 shadow-2xl backdrop-blur md:inset-x-auto md:bottom-auto md:right-3 md:top-20 md:max-h-[calc(100%-6rem)] md:w-[24rem] md:rounded-2xl md:border">
+      <div className="flex shrink-0 items-center justify-between px-4 pb-1 pt-3">
         <h2 className="text-lg font-semibold text-white">Calques</h2>
-        <button type="button" onClick={onFermer} className="touch-btn text-slate-400" aria-label="Fermer">
+        <button type="button" onClick={onFermer} className="touch-btn grid place-items-center text-slate-400" aria-label="Fermer">
           <Icone d="M18 6 6 18M6 6l12 12" />
         </button>
       </div>
-      <ul className="space-y-3">
+      <ul className="scrollbar-thin space-y-1 overflow-y-auto px-4 pb-4">
         {calques.map((c) => {
           const e = etat[c.id]
           return (
-            <li key={c.id}>
-              <div className="flex items-center gap-3">
-                <button
-                  type="button"
-                  role="switch"
-                  aria-checked={e.visible}
-                  onClick={() => setCalque(c.id, { visible: !e.visible, opacite: !e.visible && e.opacite < 0.1 ? 1 : e.opacite })}
-                  className={`relative h-7 w-12 shrink-0 rounded-full transition ${e.visible ? 'bg-cyan-500' : 'bg-slate-700'}`}
-                  aria-label={c.nom}
-                >
-                  <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-white transition-all ${e.visible ? 'left-[22px]' : 'left-0.5'}`} />
-                </button>
-                <span className="h-3 w-3 shrink-0 rounded-full" style={{ background: c.couleur }} />
-                <span className="text-[15px] text-slate-100">{c.nom}</span>
-              </div>
+            <li key={c.id} className="flex min-h-11 items-center gap-3">
+              <button
+                type="button"
+                role="switch"
+                aria-checked={e.visible}
+                onClick={() => setCalque(c.id, { visible: !e.visible, opacite: !e.visible && e.opacite < 0.1 ? 1 : e.opacite })}
+                className={`relative h-7 w-12 shrink-0 rounded-full transition ${e.visible ? 'bg-cyan-500' : 'bg-slate-700'}`}
+                aria-label={c.nom}
+              >
+                <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-white transition-all ${e.visible ? 'left-[22px]' : 'left-0.5'}`} />
+              </button>
+              <span className="h-3 w-3 shrink-0 rounded-full" style={{ background: c.couleur }} />
+              <span className="min-w-0 flex-1 text-[14px] leading-tight text-slate-100">{c.nom}</span>
               {e.visible && (
                 <input
                   type="range"
@@ -133,7 +131,7 @@ function PanneauCalques({ onFermer }: { onFermer: () => void }) {
                   step={0.05}
                   value={e.opacite}
                   onChange={(ev) => setCalque(c.id, { opacite: Number(ev.target.value) })}
-                  className="mt-1 w-full accent-cyan-400"
+                  className="w-24 shrink-0 accent-cyan-400"
                   aria-label={'Opacité ' + c.nom}
                 />
               )}
@@ -180,7 +178,7 @@ export default function Atlas() {
 
   return (
     <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(ellipse_at_center,_#1e293b_0%,_#020617_75%)]">
-      <div data-tuto="scene" className={`absolute inset-x-0 top-0 transition-[bottom] md:bottom-0 ${sel ? 'bottom-[42%] md:right-[24rem]' : 'bottom-0 md:right-0'}`}>
+      <div data-tuto="scene" className={`absolute inset-x-0 top-0 transition-[bottom] md:bottom-0 ${panneau ? 'bottom-[50%]' : sel ? 'bottom-[42%]' : 'bottom-0'} ${sel ? 'md:right-[24rem]' : panneau ? 'md:right-[25.5rem]' : 'md:right-0'}`}>
         <Scene
           calques={st.calques}
           surbrillances={sel ? [{ cle: sel.cle, cote: sel.cote, couleur: st.attaches ? '#f87171' : '#22d3ee' }] : []}
