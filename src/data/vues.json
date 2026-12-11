@@ -1,0 +1,10 @@
+[
+  { "id": "tete", "nom": "Tête et cou", "cadrer": ["Frontal bone", "Mandible", "Vertebra C7"], "azimut": 25, "marge": 0.05 },
+  { "id": "epaule", "nom": "Épaule", "cadrer": ["Scapula.r", "Clavicle.r", "Humerus.r"], "azimut": -35, "marge": 0.02 },
+  { "id": "coude", "nom": "Bras et coude", "cadrer": ["Humerus.r", "Ulna.r", "Radius.r"], "azimut": -20, "marge": 0.02 },
+  { "id": "tronc", "nom": "Tronc", "cadrer": ["Manubrium of sternum", "Twelfth rib.r", "Twelfth rib.l", "Hip bone.r", "Hip bone.l"], "azimut": 0, "marge": 0.03 },
+  { "id": "colonne", "nom": "Colonne", "cadrer": ["Atlas (C1)", "Sacrum", "Coccyx"], "azimut": 180, "marge": 0.08 },
+  { "id": "hanche", "nom": "Hanche et bassin", "cadrer": ["Hip bone.r", "Hip bone.l", "Sacrum"], "azimut": 15, "marge": 0.06 },
+  { "id": "genou", "nom": "Genou", "cadrer": ["Patella.r"], "azimut": -25, "marge": 0.12 },
+  { "id": "cheville", "nom": "Cheville et pied", "cadrer": ["Talus.r", "Calcaneus.r", "First metatarsal bone.r"], "azimut": -50, "marge": 0.05 }
+]

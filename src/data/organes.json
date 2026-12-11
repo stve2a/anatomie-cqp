@@ -1,0 +1,365 @@
+[
+  {
+    "id": "coeur",
+    "nom": "Cœur",
+    "latin": "Cor",
+    "systeme": "cardio",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Pompe musculaire à 4 cavités (2 oreillettes, 2 ventricules). Le cœur droit envoie le sang pauvre en oxygène vers les poumons ; le cœur gauche envoie le sang oxygéné dans tout le corps par l'aorte.",
+    "effort": "À l'effort, la fréquence cardiaque et le volume d'éjection systolique augmentent : le débit cardiaque (FC × VES) passe d'environ 5 L/min au repos à 20 L/min ou plus. Fréquence cardiaque maximale théorique ≈ 220 − âge. L'entraînement en endurance abaisse la fréquence cardiaque de repos.",
+    "modele3d": [
+      "Left atrium",
+      "Right atrium",
+      "Left ventricle",
+      "Right ventricle",
+      "* papillary muscle *",
+      "* leaflet *",
+      "* coronary leaflet",
+      "Non-coronary leaflet"
+    ],
+    "couleur": "#a3242c"
+  },
+  {
+    "id": "aorte",
+    "nom": "Aorte",
+    "latin": "Aorta",
+    "systeme": "cardio",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Plus grosse artère du corps. Elle part du ventricule gauche et distribue le sang oxygéné à tout l'organisme (aorte ascendante, crosse, aorte thoracique puis abdominale).",
+    "effort": "La pression artérielle systolique augmente à l'effort pour assurer un débit plus élevé vers les muscles actifs. Après l'effort, la pression redescend : un retour au calme progressif évite les malaises.",
+    "modele3d": [
+      "Ascending aorta",
+      "Aortic arch",
+      "Thoracic aorta",
+      "Abdominal aorta"
+    ],
+    "couleur": "#c0262d"
+  },
+  {
+    "id": "veines_caves",
+    "nom": "Veines caves",
+    "latin": "Venae cavae",
+    "systeme": "cardio",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Les veines caves supérieure et inférieure ramènent le sang pauvre en oxygène vers l'oreillette droite.",
+    "effort": "Le retour veineux est aidé par la pompe musculaire (contraction des mollets et des cuisses) et par la respiration. Un arrêt brutal après un effort intense peut faire chuter le retour veineux : d'où l'intérêt d'un retour au calme actif.",
+    "modele3d": [
+      "Superior vena cava",
+      "Inferior vena cava *"
+    ],
+    "couleur": "#2f5fae"
+  },
+  {
+    "id": "tronc_pulmonaire",
+    "nom": "Tronc pulmonaire",
+    "latin": "Truncus pulmonalis",
+    "systeme": "cardio",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Part du ventricule droit et conduit le sang pauvre en oxygène vers les poumons (circulation pulmonaire, ou petite circulation).",
+    "effort": "À l'effort, tout le débit cardiaque traverse les poumons : la circulation pulmonaire s'adapte pour accélérer les échanges gazeux.",
+    "modele3d": [
+      "Pulmonary trunk",
+      "Left pulmonary artery",
+      "Right pulmonary artery"
+    ],
+    "couleur": "#4a6fc0"
+  },
+  {
+    "id": "poumons",
+    "nom": "Poumons",
+    "latin": "Pulmones",
+    "systeme": "respiratoire",
+    "regions": [
+      "tronc"
+    ],
+    "bilateral": true,
+    "role": "Organes des échanges gazeux : dans les alvéoles, l'oxygène passe dans le sang et le CO₂ est rejeté. Le poumon droit a 3 lobes, le gauche 2 (place du cœur).",
+    "effort": "La ventilation (fréquence respiratoire × volume courant) passe d'environ 6 L/min au repos à plus de 100 L/min à l'effort intense. La VO₂max mesure la capacité maximale à consommer de l'oxygène.",
+    "modele3d": [
+      "Superior lobe of left lung",
+      "Inferior lobe of left lung",
+      "Superior lobe of right lung",
+      "Middle lobe of right lung",
+      "Inferior lobe of right lung"
+    ],
+    "couleur": "#e9a3a8"
+  },
+  {
+    "id": "trachee_bronches",
+    "nom": "Trachée et bronches",
+    "latin": "Trachea et bronchi",
+    "systeme": "respiratoire",
+    "regions": [
+      "tronc",
+      "tete_cou"
+    ],
+    "role": "Conduits aériens : la trachée se divise en deux bronches principales, puis en bronches lobaires et segmentaires, jusqu'aux alvéoles.",
+    "effort": "À l'effort, les bronches se dilatent (effet de l'adrénaline) pour faciliter le passage de l'air. Chez l'asthmatique, l'effort peut au contraire déclencher une bronchoconstriction.",
+    "modele3d": [
+      "Trachea",
+      "Left main bronchus",
+      "Right main bronchus",
+      "Intermediate bronchus",
+      "* lobar bronchus",
+      "* segmental bronchus *"
+    ],
+    "couleur": "#dfe8ee"
+  },
+  {
+    "id": "foie",
+    "nom": "Foie",
+    "latin": "Hepar",
+    "systeme": "organes",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Plus grosse glande du corps. Il stocke le glucose sous forme de glycogène, produit la bile, transforme les nutriments et recycle le lactate en glucose (cycle de Cori).",
+    "effort": "Pendant l'effort, le foie libère du glucose dans le sang (glycogénolyse) pour maintenir la glycémie. Il réutilise une partie du lactate produit par les muscles.",
+    "modele3d": [
+      "Liver"
+    ],
+    "couleur": "#7a2e22"
+  },
+  {
+    "id": "estomac",
+    "nom": "Estomac",
+    "latin": "Gaster",
+    "systeme": "organes",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Poche digestive qui brasse les aliments et commence la digestion des protéines grâce au suc gastrique.",
+    "effort": "À l'effort, le sang est détourné vers les muscles : la digestion ralentit. Il vaut mieux éviter un repas copieux dans les 2 à 3 heures avant une séance intense.",
+    "modele3d": [
+      "Stomach"
+    ],
+    "couleur": "#d98f7f"
+  },
+  {
+    "id": "intestin_grele",
+    "nom": "Intestin grêle",
+    "latin": "Intestinum tenue",
+    "systeme": "organes",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Duodénum, jéjunum et iléon : digestion finale et absorption des nutriments (glucides, lipides, protéines), de l'eau et des minéraux.",
+    "effort": "L'absorption des glucides et de l'eau conditionne les réserves d'énergie et l'hydratation pour l'effort.",
+    "modele3d": [
+      "Duodenum",
+      "Jejunum"
+    ],
+    "couleur": "#e7a98f"
+  },
+  {
+    "id": "colon",
+    "nom": "Gros intestin (côlon)",
+    "latin": "Intestinum crassum",
+    "systeme": "organes",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Réabsorbe l'eau et les sels minéraux, forme les selles. Abrite le microbiote intestinal.",
+    "effort": "L'activité physique régulière favorise le transit intestinal.",
+    "modele3d": [
+      "Ascending colon",
+      "Transverse colon",
+      "Descending colon",
+      "Sigmoid colon",
+      "Vermiform appendix"
+    ],
+    "couleur": "#c98b6b"
+  },
+  {
+    "id": "pancreas",
+    "nom": "Pancréas",
+    "latin": "Pancreas",
+    "systeme": "organes",
+    "regions": [
+      "tronc"
+    ],
+    "role": "Glande digestive (enzymes) et endocrine : il sécrète l'insuline (fait baisser la glycémie) et le glucagon (la fait monter).",
+    "effort": "À l'effort, l'insuline diminue et le glucagon augmente pour libérer du glucose. L'exercice améliore la sensibilité à l'insuline, d'où son intérêt dans la prévention du diabète de type 2.",
+    "modele3d": [
+      "Pancreas",
+      "Pancreatic duct",
+      "Accessory pancreatic duct"
+    ],
+    "couleur": "#e5b68f"
+  },
+  {
+    "id": "reins",
+    "nom": "Reins",
+    "latin": "Renes",
+    "systeme": "organes",
+    "regions": [
+      "tronc"
+    ],
+    "bilateral": true,
+    "role": "Filtrent le sang, éliminent les déchets (urée) dans l'urine et régulent l'eau, les sels minéraux et la pression artérielle.",
+    "effort": "À l'effort, le débit sanguin rénal diminue et les reins retiennent l'eau pour limiter la déshydratation. Il faut boire avant, pendant et après l'effort.",
+    "modele3d": [
+      "Kidney",
+      "Renal pelvis",
+      "Ureter"
+    ],
+    "couleur": "#8b3a2f"
+  },
+  {
+    "id": "surrenales",
+    "nom": "Glandes surrénales",
+    "latin": "Glandulae suprarenales",
+    "systeme": "organes",
+    "regions": [
+      "tronc"
+    ],
+    "bilateral": true,
+    "role": "Petites glandes au-dessus des reins. Elles sécrètent l'adrénaline et la noradrénaline (médullosurrénale) et le cortisol (corticosurrénale).",
+    "effort": "L'adrénaline augmente la fréquence cardiaque, dilate les bronches et mobilise le glucose et les graisses : c'est l'hormone de la mise en action.",
+    "modele3d": [
+      "Suprarenal gland"
+    ],
+    "couleur": "#d9a441"
+  },
+  {
+    "id": "vessie",
+    "nom": "Vessie",
+    "latin": "Vesica urinaria",
+    "systeme": "organes",
+    "regions": [
+      "hanche"
+    ],
+    "role": "Réservoir de l'urine avant son évacuation.",
+    "effort": "Le plancher pelvien soutient la vessie : sauts et gainage mal maîtrisés peuvent favoriser des fuites urinaires (penser au travail du périnée).",
+    "modele3d": [
+      "Urinary bladder"
+    ],
+    "couleur": "#e2c39a"
+  },
+  {
+    "id": "thyroide",
+    "nom": "Thyroïde",
+    "latin": "Glandula thyroidea",
+    "systeme": "organes",
+    "regions": [
+      "tete_cou"
+    ],
+    "role": "Glande du cou qui produit les hormones thyroïdiennes (T3, T4), régulatrices du métabolisme de base.",
+    "effort": "Les hormones thyroïdiennes influencent la dépense énergétique et la fréquence cardiaque au repos comme à l'effort.",
+    "modele3d": [
+      "Thyroid gland"
+    ],
+    "couleur": "#b5564a"
+  },
+  {
+    "id": "encephale",
+    "nom": "Encéphale (cerveau, cervelet, tronc cérébral)",
+    "latin": "Encephalon",
+    "systeme": "nerveux",
+    "regions": [
+      "tete_cou"
+    ],
+    "role": "Centre de commande : le cortex moteur décide et prépare le mouvement, le cervelet coordonne et ajuste l'équilibre, le tronc cérébral régule la respiration et le rythme cardiaque.",
+    "effort": "L'apprentissage d'une chorégraphie en cours collectif sollicite le cortex et le cervelet (coordination, mémoire motrice). Le tronc cérébral augmente automatiquement la ventilation et la fréquence cardiaque à l'effort.",
+    "modele3d": [
+      "White matter of telencephalon",
+      "* gyrus*",
+      "* lobule",
+      "Pons",
+      "Midbrain",
+      "Medulla oblongata",
+      "Hypothalamus",
+      "Thalamus",
+      "* of cerebellum",
+      "Flocculus",
+      "Corpus callosum",
+      "Hippocampus"
+    ],
+    "couleur": "#e8c4bc"
+  },
+  {
+    "id": "moelle_epiniere",
+    "nom": "Moelle épinière",
+    "latin": "Medulla spinalis",
+    "systeme": "nerveux",
+    "regions": [
+      "colonne"
+    ],
+    "role": "Prolonge l'encéphale dans le canal vertébral. Elle transmet les ordres moteurs et les informations sensitives, et gère les réflexes (réflexe myotatique).",
+    "effort": "Le réflexe myotatique (étirement brusque → contraction) intervient dans les sauts et la pliométrie.",
+    "modele3d": [
+      "White matter of spinal cord",
+      "Anterior horn of spinal cord",
+      "Posterior horn of spinal cord",
+      "* spinocerebellar tract"
+    ],
+    "couleur": "#f1e3b0"
+  },
+  {
+    "id": "nerf_sciatique",
+    "nom": "Nerf sciatique",
+    "latin": "Nervus ischiadicus",
+    "systeme": "nerveux",
+    "regions": [
+      "hanche",
+      "cuisse"
+    ],
+    "bilateral": true,
+    "role": "Plus gros nerf du corps. Il innerve les ischio-jambiers puis se divise en nerfs tibial et fibulaire commun pour la jambe et le pied.",
+    "effort": "Il passe sous (ou à travers) le muscle piriforme : une tension de ce muscle peut l'irriter (syndrome du piriforme).",
+    "modele3d": [
+      "Sciatic nerve",
+      "Tibial nerve",
+      "Common fibular nerve"
+    ],
+    "couleur": "#e9d46a"
+  },
+  {
+    "id": "plexus_brachial",
+    "nom": "Plexus brachial et nerfs du membre supérieur",
+    "latin": "Plexus brachialis",
+    "systeme": "nerveux",
+    "regions": [
+      "epaule",
+      "bras"
+    ],
+    "bilateral": true,
+    "role": "Réseau de nerfs (C5 à T1) qui donne les nerfs du membre supérieur : musculo-cutané, axillaire, radial, médian et ulnaire.",
+    "effort": "Commande tous les muscles de l'épaule, du bras et de la main.",
+    "modele3d": [
+      "* of brachial plexus",
+      "Roots of brachial plexus",
+      "Median nerve",
+      "Radial nerve",
+      "Ulnar nerve",
+      "Musculocutaneous nerve",
+      "Axillary nerve"
+    ],
+    "couleur": "#e9d46a"
+  },
+  {
+    "id": "nerf_femoral",
+    "nom": "Nerf fémoral",
+    "latin": "Nervus femoralis",
+    "systeme": "nerveux",
+    "regions": [
+      "hanche",
+      "cuisse"
+    ],
+    "bilateral": true,
+    "role": "Issu du plexus lombaire (L2-L4), il innerve le quadriceps, le sartorius et l'iliaque.",
+    "effort": "Il commande les extenseurs du genou, essentiels au squat, à la fente et à la montée de marche.",
+    "modele3d": [
+      "Femoral nerve"
+    ],
+    "couleur": "#e9d46a"
+  }
+]

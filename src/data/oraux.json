@@ -1,0 +1,146 @@
+[
+ {
+  "question": "Présentez votre séance et justifiez vos choix.",
+  "points": [
+   "Public visé et objectif précis de la séance (ex. améliorer l'endurance cardio de débutants).",
+   "Échauffement progressif (8 à 15 min) : élévation de la FC, mobilisation articulaire, mouvements en lien avec le cours.",
+   "Corps de séance : exercices, durée, intensité, BPM, matériel, options de niveau.",
+   "Retour au calme : baisse progressive de l'intensité, puis étirements doux ou relaxation.",
+   "Sécurité : vérification du matériel et de l'espace, consignes de placement, hydratation."
+  ]
+ },
+ {
+  "question": "Comment adaptez-vous un exercice pour un débutant et pour un pratiquant confirmé ?",
+  "points": [
+   "Jouer sur l'impact (low ou high impact), l'amplitude, la vitesse (BPM), la charge, le bras de levier.",
+   "Réduire ou augmenter la durée d'effort et le temps de récupération.",
+   "Montrer les options en même temps, laisser chacun choisir, valoriser l'option facile.",
+   "Exemple : pompe sur les genoux ou mains surélevées → pompe classique → pompe avec pieds surélevés."
+  ]
+ },
+ {
+  "question": "Un pratiquant fait un malaise pendant votre cours. Que faites-vous ?",
+  "points": [
+   "Arrêter son effort, le mettre au repos dans la position où il se sent le mieux, sécuriser le reste du groupe.",
+   "Lui poser des questions (douleur, traitement, antécédents), l'observer.",
+   "Appeler le 15 en cas de doute ou de signe grave (douleur thoracique, perte de connaissance, signes d'AVC).",
+   "S'il ne répond plus et ne respire plus : alerter, massage cardiaque, défibrillateur."
+  ]
+ },
+ {
+  "question": "Comment choisissez-vous votre musique ?",
+  "points": [
+   "Le BPM selon l'activité : step plus lent (environ 118-128), cardio/LIA plus rapide, retour au calme lent.",
+   "Une musique structurée en phrases de 32 temps pour construire les enchaînements.",
+   "Le volume adapté : on doit entendre les consignes, protéger l'audition des pratiquants et sa propre voix.",
+   "Musique diffusée avec les droits payés par la structure (SACEM)."
+  ]
+ },
+ {
+  "question": "Quels muscles travaillent dans un squat ?",
+  "points": [
+   "Quadriceps (extension du genou), grand fessier (extension de la hanche), ischio-jambiers.",
+   "Adducteurs, triceps sural en stabilisation, muscles du tronc (gainage, transverse) et érecteurs du rachis.",
+   "Consignes : genoux dans l'axe des pieds, dos neutre, poids réparti sur tout le pied, expiration à la montée."
+  ]
+ },
+ {
+  "question": "Quelles filières énergétiques votre séance sollicite-t-elle ?",
+  "points": [
+   "Effort continu modéré de plus de 2-3 min : filière aérobie (glucides et lipides, avec oxygène).",
+   "Efforts intenses de 30 s à 2 min : anaérobie lactique (glycolyse).",
+   "Sprints ou explosivité de moins de 10 s : anaérobie alactique (phosphocréatine).",
+   "Les trois filières fonctionnent toujours ensemble, c'est la dominante qui change."
+  ]
+ },
+ {
+  "question": "Comment corrigez-vous un pratiquant qui exécute mal un mouvement ?",
+  "points": [
+   "D'abord une consigne collective (sans le pointer du doigt), puis une correction individuelle si besoin.",
+   "Une consigne claire, positive, qui donne la solution (« genoux vers l'extérieur » plutôt que « c'est faux »).",
+   "Montrer le bon geste, proposer une option plus simple, valoriser le progrès.",
+   "Le toucher seulement en prévenant et avec l'accord de la personne."
+  ]
+ },
+ {
+  "question": "Une femme enceinte veut participer à votre cours. Que faites-vous ?",
+  "points": [
+   "Lui demander si elle a l'accord de son médecin ou de sa sage-femme.",
+   "Privilégier une intensité modérée, sans sauts ni risque de chute ou de choc.",
+   "Éviter les abdominaux en crunch et la position allongée prolongée sur le dos en fin de grossesse.",
+   "Hydratation, pas de surchauffe, arrêt au moindre signe anormal."
+  ]
+ },
+ {
+  "question": "Comment gérez-vous un groupe de niveaux différents ?",
+  "points": [
+   "Proposer systématiquement plusieurs options (facile, intermédiaire, difficile).",
+   "Placer les débutants où ils voient bien l'instructeur.",
+   "Donner des repères d'intensité (échelle de Borg, test de la parole) pour que chacun se règle.",
+   "Utiliser des enchaînements simples avec des variantes plutôt qu'une chorégraphie trop complexe."
+  ]
+ },
+ {
+  "question": "Expliquez votre méthode de construction chorégraphique.",
+  "points": [
+   "Méthode linéaire : on enchaîne les mouvements sans les mémoriser.",
+   "Add-on : on ajoute un mouvement à chaque étape (A, puis A+B, puis A+B+C).",
+   "Pyramide (réduction) : on réduit le nombre de répétitions (8, 4, 2, 1).",
+   "Holding pattern : un mouvement simple pendant qu'on explique la suite. On construit sur des phrases de 32 temps et on anticipe les consignes."
+  ]
+ },
+ {
+  "question": "Comment évaluez-vous l'intensité de votre cours ?",
+  "points": [
+   "Fréquence cardiaque (% de la FC max, méthode de Karvonen).",
+   "Échelle de Borg (effort ressenti).",
+   "Test de la parole : peut-on parler en faisant des phrases ?",
+   "Observation : rougeur, essoufflement, sueur, qualité des mouvements."
+  ]
+ },
+ {
+  "question": "Quelles sont vos obligations en tant qu'instructeur ?",
+  "points": [
+   "Avoir une qualification reconnue et une carte professionnelle à jour (renouvelée tous les 5 ans).",
+   "Obligation de moyens en sécurité : matériel vérifié, consignes, adaptation au public.",
+   "Connaître les gestes de secours et les numéros d'urgence.",
+   "Respect du droit à l'image, confidentialité des données de santé, prévention du dopage, signalement des mineurs en danger."
+  ]
+ },
+ {
+  "question": "Un senior veut s'inscrire à vos cours. Que lui proposez-vous ?",
+  "points": [
+   "Un entretien pour connaître sa santé, ses traitements, ses objectifs, et l'avis médical si besoin.",
+   "Des cours avec équilibre, renforcement, mobilité, en low impact.",
+   "Une progression douce et des temps de récupération plus longs.",
+   "Des repères simples pour qu'il gère son intensité."
+  ]
+ },
+ {
+  "question": "Comment fidélisez-vous vos adhérents ?",
+  "points": [
+   "Accueil personnalisé (prénom), suivi des nouveaux, relances après une absence.",
+   "Des cours variés et de qualité, des objectifs et des progrès visibles.",
+   "Un bon climat dans le groupe, de l'écoute, des événements.",
+   "Prendre en compte les retours et les réclamations."
+  ]
+ },
+ {
+  "question": "Présentez votre projet professionnel.",
+  "points": [
+   "Où vous voulez travailler (club, association, indépendant) et avec quels publics.",
+   "Votre statut envisagé (salarié, micro-entrepreneur) et ce que cela implique (assurance RC pro, déclaration).",
+   "Les compétences que vous avez acquises pendant le stage, vos points à améliorer.",
+   "Vos projets de formation (autres concepts de cours, BPJEPS…)."
+  ]
+ },
+ {
+  "question": "Un adhérent se plaint de votre cours. Comment réagissez-vous ?",
+  "points": [
+   "L'écouter calmement sans l'interrompre.",
+   "Reformuler sa demande pour montrer qu'on l'a comprise.",
+   "S'excuser si c'est justifié et proposer une solution concrète.",
+   "Faire le point plus tard avec lui ou avec le responsable si besoin."
+  ]
+ }
+]

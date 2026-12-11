@@ -1,0 +1,10 @@
+{
+ "squelette": "modeles-b64/squelette.json",
+ "muscles": "modeles-b64/muscles.json",
+ "articulations": "modeles-b64/articulations.json",
+ "organes": "modeles-b64/organes.json",
+ "cardio": "modeles-b64/cardio.json",
+ "nerveux": "modeles-b64/nerveux.json",
+ "peau": "modeles-b64/peau.json",
+ "insertions": "modeles-b64/insertions.json"
+}

@@ -1,0 +1,1259 @@
+[
+  {
+    "id": "deltoide",
+    "nom": "Deltoïde",
+    "latin": "Musculus deltoideus",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Tiers latéral de la clavicule (faisceau antérieur), acromion (faisceau moyen), épine de la scapula (faisceau postérieur).",
+    "insertion": "Tubérosité deltoïdienne, sur la face latérale de la diaphyse de l'humérus.",
+    "action": "Abduction de l'épaule (faisceau moyen). Flexion et rotation médiale (faisceau antérieur). Extension et rotation latérale (faisceau postérieur).",
+    "innervation": "Nerf axillaire (C5-C6).",
+    "exercices": [
+      "Élévations latérales",
+      "Développé épaules",
+      "Pompes",
+      "Burpees",
+      "Jumping jacks (bras)"
+    ],
+    "modele3d": [
+      "Clavicular part of deltoid muscle",
+      "Acromial part of deltoid muscle",
+      "Scapular spinal part of deltoid muscle"
+    ]
+  },
+  {
+    "id": "biceps_brachial",
+    "nom": "Biceps brachial",
+    "latin": "Musculus biceps brachii",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "bras",
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Longue portion : tubercule supraglénoïdal de la scapula. Courte portion : processus coracoïde de la scapula.",
+    "insertion": "Tubérosité radiale (tubérosité bicipitale) et aponévrose bicipitale sur le fascia de l'avant-bras.",
+    "action": "Flexion du coude et supination de l'avant-bras. Accessoirement flexion de l'épaule (surtout la courte portion).",
+    "innervation": "Nerf musculo-cutané (C5-C6).",
+    "exercices": [
+      "Curl biceps (barre ou haltères)",
+      "Tractions en supination",
+      "Rowing",
+      "Tirage horizontal"
+    ],
+    "modele3d": [
+      "Long head of biceps brachii",
+      "Short head of biceps brachii"
+    ]
+  },
+  {
+    "id": "brachial",
+    "nom": "Brachial",
+    "latin": "Musculus brachialis",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "bras"
+    ],
+    "bilateral": true,
+    "origine": "Moitié distale de la face antérieure de l'humérus.",
+    "insertion": "Tubérosité de l'ulna et processus coronoïde.",
+    "action": "Flexion du coude, quelle que soit la position de l'avant-bras (fléchisseur le plus puissant du coude).",
+    "innervation": "Nerf musculo-cutané (C5-C6).",
+    "exercices": [
+      "Curl marteau",
+      "Curl pronation",
+      "Tractions"
+    ],
+    "modele3d": [
+      "Brachialis muscle"
+    ]
+  },
+  {
+    "id": "brachioradial",
+    "nom": "Brachio-radial",
+    "latin": "Musculus brachioradialis",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "avant_bras",
+      "bras"
+    ],
+    "bilateral": true,
+    "origine": "Crête supracondylaire latérale de l'humérus (bord latéral, partie distale).",
+    "insertion": "Base du processus styloïde du radius.",
+    "action": "Flexion du coude, surtout avant-bras en position neutre (pouce vers le haut). Ramène l'avant-bras en position neutre depuis la pronation ou la supination.",
+    "innervation": "Nerf radial (C5-C6).",
+    "exercices": [
+      "Curl marteau",
+      "Rowing prise neutre",
+      "Farmer's walk"
+    ],
+    "modele3d": [
+      "Brachioradialis muscle"
+    ]
+  },
+  {
+    "id": "triceps_brachial",
+    "nom": "Triceps brachial",
+    "latin": "Musculus triceps brachii",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "bras",
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Longue portion : tubercule infraglénoïdal de la scapula. Vaste latéral : face postérieure de l'humérus, au-dessus du sillon du nerf radial. Vaste médial : face postérieure de l'humérus, au-dessous du sillon du nerf radial.",
+    "insertion": "Olécrane de l'ulna.",
+    "action": "Extension du coude (les trois chefs). La longue portion participe à l'extension et à l'adduction de l'épaule.",
+    "innervation": "Nerf radial (C6-C8).",
+    "exercices": [
+      "Pompes",
+      "Dips",
+      "Extension triceps (barre au front, kick-back)",
+      "Développé couché",
+      "Burpees"
+    ],
+    "modele3d": [
+      "Long head of triceps brachii",
+      "Lateral head of triceps brachii",
+      "Medial head of triceps brachii"
+    ]
+  },
+  {
+    "id": "grand_pectoral",
+    "nom": "Grand pectoral",
+    "latin": "Musculus pectoralis major",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "tronc",
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Faisceau claviculaire : moitié médiale de la clavicule. Faisceau sterno-costal : face antérieure du sternum et cartilages des côtes 1 à 6. Faisceau abdominal : gaine du muscle droit de l'abdomen.",
+    "insertion": "Crête du tubercule majeur de l'humérus (lèvre latérale du sillon intertuberculaire).",
+    "action": "Adduction, rotation médiale et flexion horizontale de l'épaule. Le faisceau claviculaire fléchit l'épaule ; le faisceau sterno-costal ramène le bras fléchi vers le bas (extension depuis une position élevée).",
+    "innervation": "Nerfs pectoraux médial et latéral (C5-T1).",
+    "exercices": [
+      "Pompes",
+      "Développé couché",
+      "Écartés",
+      "Burpees",
+      "Pompes genoux"
+    ],
+    "modele3d": [
+      "Clavicular head of pectoralis major muscle",
+      "Sternocostal head of pectoralis major muscle",
+      "(Abdominal part of pectoralis major muscle)"
+    ]
+  },
+  {
+    "id": "petit_pectoral",
+    "nom": "Petit pectoral",
+    "latin": "Musculus pectoralis minor",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "tronc",
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Faces antérieures des côtes 3, 4 et 5, près des cartilages costaux.",
+    "insertion": "Processus coracoïde de la scapula.",
+    "action": "Abaissement et protraction (antépulsion) de la scapula, rotation inférieure. Muscle inspirateur accessoire (élève les côtes quand la scapula est fixée).",
+    "innervation": "Nerf pectoral médial (C8-T1).",
+    "exercices": [
+      "Pompes",
+      "Dips",
+      "Travail d'ouverture thoracique en mobilité (étirement)"
+    ],
+    "modele3d": [
+      "Pectoralis minor muscle"
+    ]
+  },
+  {
+    "id": "dentele_anterieur",
+    "nom": "Dentelé antérieur",
+    "latin": "Musculus serratus anterior",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "tronc",
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Faces externes des côtes 1 à 9, par des digitations.",
+    "insertion": "Bord médial de la scapula, sur sa face costale (antérieure).",
+    "action": "Protraction (abduction) de la scapula et rotation supérieure (sonnette latérale). Plaque la scapula contre le thorax. Inspirateur accessoire.",
+    "innervation": "Nerf thoracique long (C5-C7).",
+    "exercices": [
+      "Pompes avec protraction finale (push-up plus)",
+      "Gainage planche",
+      "Développé épaules",
+      "Mountain climbers"
+    ],
+    "modele3d": [
+      "Serratus anterior muscle"
+    ]
+  },
+  {
+    "id": "trapeze",
+    "nom": "Trapèze",
+    "latin": "Musculus trapezius",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "tronc",
+      "epaule",
+      "tete_cou",
+      "colonne"
+    ],
+    "bilateral": true,
+    "origine": "Ligne nucale supérieure, protubérance occipitale externe, ligament nucal et processus épineux de C7 à T12.",
+    "insertion": "Tiers latéral de la clavicule (faisceau supérieur), acromion (faisceau moyen) et épine de la scapula (faisceaux moyen et inférieur).",
+    "action": "Faisceau supérieur : élévation de la scapula, extension et inclinaison de la tête. Faisceau moyen : adduction (rétraction) de la scapula. Faisceau inférieur : abaissement de la scapula. Supérieur et inférieur ensemble : rotation supérieure de la scapula.",
+    "innervation": "Nerf accessoire (XI) et branches des nerfs cervicaux C3-C4.",
+    "exercices": [
+      "Shrugs (haussements d'épaules)",
+      "Rowing",
+      "Tirage horizontal",
+      "Face pull",
+      "Développé épaules"
+    ],
+    "modele3d": [
+      "Descending part of trapezius muscle",
+      "Transverse part of trapezius muscle",
+      "Ascending part of trapezius muscle"
+    ]
+  },
+  {
+    "id": "grand_dorsal",
+    "nom": "Grand dorsal",
+    "latin": "Musculus latissimus dorsi",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "tronc",
+      "epaule",
+      "colonne"
+    ],
+    "bilateral": true,
+    "origine": "Processus épineux de T7 à L5 et crête sacrée (via le fascia thoraco-lombaire), tiers postérieur de la crête iliaque, 3 ou 4 dernières côtes, et parfois angle inférieur de la scapula.",
+    "insertion": "Fond du sillon intertuberculaire de l'humérus (crête du tubercule mineur).",
+    "action": "Adduction, extension et rotation médiale de l'épaule. Abaissement de la ceinture scapulaire. Participe à la stabilisation lombaire via le fascia thoraco-lombaire.",
+    "innervation": "Nerf thoraco-dorsal (C6-C8).",
+    "exercices": [
+      "Tractions",
+      "Tirage vertical",
+      "Rowing",
+      "Pull-over",
+      "Rameur"
+    ],
+    "modele3d": [
+      "Latissimus dorsi muscle"
+    ]
+  },
+  {
+    "id": "rhomboides",
+    "nom": "Rhomboïdes (grand et petit)",
+    "latin": "Musculi rhomboideus major et minor",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "tronc",
+      "epaule",
+      "colonne"
+    ],
+    "bilateral": true,
+    "origine": "Petit rhomboïde : ligament nucal et processus épineux de C7 et T1. Grand rhomboïde : processus épineux de T2 à T5.",
+    "insertion": "Bord médial de la scapula (de l'épine à l'angle inférieur).",
+    "action": "Adduction (rétraction) et élévation de la scapula, rotation inférieure. Fixent la scapula au thorax.",
+    "innervation": "Nerf dorsal de la scapula (C4-C5).",
+    "exercices": [
+      "Rowing",
+      "Tirage horizontal",
+      "Face pull",
+      "Oiseau (élévations postérieures)",
+      "Superman"
+    ],
+    "modele3d": [
+      "Rhomboid major muscle",
+      "Rhomboid minor muscle"
+    ]
+  },
+  {
+    "id": "elevateur_scapula",
+    "nom": "Élévateur de la scapula",
+    "latin": "Musculus levator scapulae",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "tete_cou",
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Processus transverses des vertèbres cervicales C1 à C4.",
+    "insertion": "Angle supérieur de la scapula.",
+    "action": "Élévation de la scapula et rotation inférieure. Si la scapula est fixée : inclinaison latérale et extension du cou.",
+    "innervation": "Nerf dorsal de la scapula (C3-C5).",
+    "exercices": [
+      "Shrugs",
+      "Étirements du cou (mobilité)"
+    ],
+    "modele3d": [
+      "Levator scapulae"
+    ]
+  },
+  {
+    "id": "supra_epineux",
+    "nom": "Supra-épineux (coiffe des rotateurs)",
+    "latin": "Musculus supraspinatus",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Fosse supra-épineuse de la scapula.",
+    "insertion": "Facette supérieure du tubercule majeur de l'humérus.",
+    "action": "Initie l'abduction de l'épaule (premiers degrés) et stabilise la tête humérale dans la glène.",
+    "innervation": "Nerf suprascapulaire (C5-C6).",
+    "exercices": [
+      "Élévations latérales légères",
+      "Full can (élévation pouce vers le haut)",
+      "Échauffement épaules avec élastique"
+    ],
+    "modele3d": [
+      "Supraspinatus muscle"
+    ]
+  },
+  {
+    "id": "infra_epineux",
+    "nom": "Infra-épineux (coiffe des rotateurs)",
+    "latin": "Musculus infraspinatus",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Fosse infra-épineuse de la scapula.",
+    "insertion": "Facette moyenne du tubercule majeur de l'humérus.",
+    "action": "Rotation latérale (externe) de l'épaule. Stabilise la tête humérale.",
+    "innervation": "Nerf suprascapulaire (C5-C6).",
+    "exercices": [
+      "Rotations externes avec élastique",
+      "Face pull",
+      "Oiseau"
+    ],
+    "modele3d": [
+      "Infraspinatus muscle"
+    ]
+  },
+  {
+    "id": "petit_rond",
+    "nom": "Petit rond (coiffe des rotateurs)",
+    "latin": "Musculus teres minor",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Partie supérieure du bord latéral de la scapula.",
+    "insertion": "Facette inférieure du tubercule majeur de l'humérus.",
+    "action": "Rotation latérale de l'épaule et faible adduction. Stabilise la tête humérale.",
+    "innervation": "Nerf axillaire (C5-C6).",
+    "exercices": [
+      "Rotations externes avec élastique",
+      "Face pull"
+    ],
+    "modele3d": [
+      "Teres minor muscle"
+    ]
+  },
+  {
+    "id": "subscapulaire",
+    "nom": "Subscapulaire (coiffe des rotateurs)",
+    "latin": "Musculus subscapularis",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Fosse subscapulaire (face antérieure de la scapula).",
+    "insertion": "Tubercule mineur de l'humérus.",
+    "action": "Rotation médiale (interne) de l'épaule. Stabilise la tête humérale vers l'avant.",
+    "innervation": "Nerfs subscapulaires supérieur et inférieur (C5-C6).",
+    "exercices": [
+      "Rotations internes avec élastique",
+      "Pompes",
+      "Développé couché"
+    ],
+    "modele3d": [
+      "Subscapularis muscle"
+    ]
+  },
+  {
+    "id": "grand_rond",
+    "nom": "Grand rond",
+    "latin": "Musculus teres major",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "epaule",
+      "tronc"
+    ],
+    "bilateral": true,
+    "origine": "Face postérieure de l'angle inférieur de la scapula.",
+    "insertion": "Crête du tubercule mineur de l'humérus (lèvre médiale du sillon intertuberculaire).",
+    "action": "Adduction, extension et rotation médiale de l'épaule (synergiste du grand dorsal).",
+    "innervation": "Nerf subscapulaire inférieur (C5-C7).",
+    "exercices": [
+      "Tractions",
+      "Tirage vertical",
+      "Rowing"
+    ],
+    "modele3d": [
+      "Teres major muscle"
+    ]
+  },
+  {
+    "id": "coraco_brachial",
+    "nom": "Coraco-brachial",
+    "latin": "Musculus coracobrachialis",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "bras",
+      "epaule"
+    ],
+    "bilateral": true,
+    "origine": "Processus coracoïde de la scapula.",
+    "insertion": "Tiers moyen de la face médiale de l'humérus.",
+    "action": "Flexion et adduction de l'épaule.",
+    "innervation": "Nerf musculo-cutané (C5-C7).",
+    "exercices": [
+      "Élévations frontales",
+      "Pompes",
+      "Écartés"
+    ],
+    "modele3d": [
+      "Coracobrachialis muscle"
+    ]
+  },
+  {
+    "id": "flechisseurs_avant_bras",
+    "nom": "Fléchisseurs de l'avant-bras (loge antérieure)",
+    "latin": "Musculi flexores antebrachii (flexor carpi radialis, palmaris longus, flexor carpi ulnaris, flexor digitorum superficialis…)",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "avant_bras"
+    ],
+    "bilateral": true,
+    "origine": "Épicondyle médial de l'humérus (tendon commun des fléchisseurs) et faces antérieures du radius et de l'ulna.",
+    "insertion": "Bases des métacarpiens et phalanges des doigts, face palmaire.",
+    "action": "Flexion du poignet et des doigts, pronation (rond pronateur). Force de préhension.",
+    "innervation": "Nerfs médian et ulnaire (C6-T1).",
+    "exercices": [
+      "Tractions",
+      "Farmer's walk",
+      "Rowing",
+      "Kettlebell swing (tenue)"
+    ],
+    "modele3d": [
+      "Flexor carpi radialis",
+      "Humeral head of flexor carpi ulnaris",
+      "Ulnar head of flexor carpi ulnaris",
+      "Palmaris longus muscle",
+      "* head of flexor digitorum superficialis",
+      "Flexor digitorum profundus",
+      "Superficial head of pronator teres",
+      "Deep head of pronator teres"
+    ]
+  },
+  {
+    "id": "extenseurs_avant_bras",
+    "nom": "Extenseurs de l'avant-bras (loge postérieure)",
+    "latin": "Musculi extensores antebrachii (extensor carpi radialis longus et brevis, extensor digitorum, extensor carpi ulnaris…)",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "avant_bras"
+    ],
+    "bilateral": true,
+    "origine": "Épicondyle latéral de l'humérus (tendon commun des extenseurs) et faces postérieures du radius et de l'ulna.",
+    "insertion": "Bases des métacarpiens et phalanges des doigts, face dorsale.",
+    "action": "Extension du poignet et des doigts, supination (supinateur). Stabilisent le poignet lors de la préhension.",
+    "innervation": "Nerf radial (C6-C8).",
+    "exercices": [
+      "Pompes (stabilisation du poignet)",
+      "Extensions de poignet avec élastique",
+      "Tenue d'haltères"
+    ],
+    "modele3d": [
+      "Extensor carpi radialis longus",
+      "Extensor carpi radialis brevis",
+      "Extensor digitorum",
+      "Humeral head of extensor carpi ulnaris",
+      "Ulnar head of extensor carpi ulnaris",
+      "Extensor digiti minimi",
+      "Supinator"
+    ]
+  },
+  {
+    "id": "sterno_cleido_mastoidien",
+    "nom": "Sterno-cléido-mastoïdien",
+    "latin": "Musculus sternocleidomastoideus",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "tete_cou"
+    ],
+    "bilateral": true,
+    "origine": "Manubrium sternal (chef sternal) et tiers médial de la clavicule (chef claviculaire).",
+    "insertion": "Processus mastoïde de l'os temporal et ligne nucale supérieure.",
+    "action": "Contraction unilatérale : inclinaison homolatérale et rotation controlatérale de la tête. Contraction bilatérale : flexion du cou (tête en avant). Inspirateur accessoire.",
+    "innervation": "Nerf accessoire (XI) et C2-C3.",
+    "exercices": [
+      "Crunch (stabilisation de la tête)",
+      "Mobilité cervicale",
+      "Gainage (maintien de la nuque)"
+    ],
+    "modele3d": [
+      "Sternocleidomastoid muscle"
+    ]
+  },
+  {
+    "id": "droit_abdomen",
+    "nom": "Droit de l'abdomen",
+    "latin": "Musculus rectus abdominis",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "tronc"
+    ],
+    "bilateral": true,
+    "origine": "Crête pubienne et symphyse pubienne.",
+    "insertion": "Processus xiphoïde du sternum et cartilages costaux des côtes 5, 6 et 7.",
+    "action": "Flexion du tronc (rapproche le thorax du bassin), rétroversion du bassin, compression des viscères abdominaux, expiration forcée.",
+    "innervation": "Nerfs intercostaux T7 à T12.",
+    "exercices": [
+      "Crunch",
+      "Relevé de jambes",
+      "Gainage planche",
+      "Hollow hold",
+      "Mountain climbers"
+    ],
+    "modele3d": [
+      "Rectus abdominis muscle"
+    ]
+  },
+  {
+    "id": "oblique_externe",
+    "nom": "Oblique externe de l'abdomen",
+    "latin": "Musculus obliquus externus abdominis",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "tronc"
+    ],
+    "bilateral": true,
+    "origine": "Faces externes des côtes 5 à 12 (digitations entrecroisées avec le dentelé antérieur).",
+    "insertion": "Lèvre externe de la crête iliaque, ligament inguinal, et ligne blanche par son aponévrose.",
+    "action": "Bilatéral : flexion du tronc et compression abdominale. Unilatéral : inclinaison latérale du même côté et rotation du tronc vers le côté opposé.",
+    "innervation": "Nerfs intercostaux T7 à T12.",
+    "exercices": [
+      "Crunch oblique",
+      "Gainage latéral",
+      "Russian twist",
+      "Woodchop",
+      "Mountain climbers croisés"
+    ],
+    "modele3d": [
+      "External abdominal oblique muscle"
+    ]
+  },
+  {
+    "id": "oblique_interne",
+    "nom": "Oblique interne de l'abdomen",
+    "latin": "Musculus obliquus internus abdominis",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "tronc"
+    ],
+    "bilateral": true,
+    "origine": "Fascia thoraco-lombaire, crête iliaque (ligne intermédiaire) et ligament inguinal.",
+    "insertion": "Bords inférieurs des côtes 10 à 12, ligne blanche et pubis (tendon conjoint).",
+    "action": "Bilatéral : flexion du tronc et compression abdominale. Unilatéral : inclinaison latérale et rotation du tronc du même côté (il travaille avec l'oblique externe opposé).",
+    "innervation": "Nerfs intercostaux T7-T12, nerfs ilio-hypogastrique et ilio-inguinal.",
+    "exercices": [
+      "Gainage latéral",
+      "Russian twist",
+      "Crunch oblique",
+      "Pallof press"
+    ],
+    "modele3d": [
+      "Internal abdominal oblique muscle"
+    ]
+  },
+  {
+    "id": "transverse_abdomen",
+    "nom": "Transverse de l'abdomen",
+    "latin": "Musculus transversus abdominis",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "tronc",
+      "colonne"
+    ],
+    "bilateral": true,
+    "origine": "Cartilages costaux des côtes 7 à 12, fascia thoraco-lombaire, crête iliaque et ligament inguinal.",
+    "insertion": "Ligne blanche et pubis, par son aponévrose.",
+    "action": "Compression des viscères (effet « ceinture »), stabilisation lombo-pelvienne, expiration forcée. Muscle clé du gainage.",
+    "innervation": "Nerfs intercostaux T7-T12, nerfs ilio-hypogastrique et ilio-inguinal.",
+    "exercices": [
+      "Gainage planche",
+      "Vacuum (rentrée du ventre)",
+      "Dead bug",
+      "Bird dog",
+      "Hollow hold"
+    ],
+    "modele3d": [
+      "Transversus abdominis muscle"
+    ]
+  },
+  {
+    "id": "carre_lombes",
+    "nom": "Carré des lombes",
+    "latin": "Musculus quadratus lumborum",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "tronc",
+      "colonne",
+      "hanche"
+    ],
+    "bilateral": true,
+    "origine": "Lèvre interne de la crête iliaque et ligament ilio-lombaire.",
+    "insertion": "Bord inférieur de la 12e côte et processus transverses de L1 à L4.",
+    "action": "Inclinaison latérale du tronc (unilatéral), élévation du bassin du même côté, abaissement de la 12e côte (expiration), stabilisation lombaire (bilatéral).",
+    "innervation": "Nerf subcostal (T12) et rameaux de L1-L4.",
+    "exercices": [
+      "Gainage latéral",
+      "Suitcase carry (marche avec une charge d'un côté)",
+      "Inclinaisons latérales"
+    ],
+    "modele3d": [
+      "Quadratus lumborum muscle"
+    ]
+  },
+  {
+    "id": "erecteurs_rachis",
+    "nom": "Érecteurs du rachis",
+    "latin": "Musculus erector spinae (iliocostalis, longissimus, spinalis)",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "colonne",
+      "tronc"
+    ],
+    "bilateral": true,
+    "origine": "Face postérieure du sacrum, crête iliaque, processus épineux des vertèbres lombaires et fascia thoraco-lombaire (tendon commun).",
+    "insertion": "Angles des côtes (ilio-costal), processus transverses et processus mastoïde (longissimus), processus épineux (épineux).",
+    "action": "Extension du rachis et de la tête (bilatéral), inclinaison latérale (unilatéral). Contrôlent la flexion du tronc en excentrique et maintiennent la posture.",
+    "innervation": "Rameaux dorsaux des nerfs spinaux.",
+    "exercices": [
+      "Soulevé de terre",
+      "Good morning",
+      "Superman",
+      "Hip hinge",
+      "Kettlebell swing"
+    ],
+    "modele3d": [
+      "Iliocostalis lumborum muscle",
+      "Iliocostalis thoracis muscle",
+      "Iliocostalis colli muscle",
+      "Longissimus thoracis muscle",
+      "Longissimus colli muscle",
+      "Longissimus capitis muscle",
+      "Spinalis thoracis muscle",
+      "Spinalis colli muscle",
+      "Spinalis capitis muscle"
+    ]
+  },
+  {
+    "id": "multifides",
+    "nom": "Multifides",
+    "latin": "Musculi multifidi",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "colonne"
+    ],
+    "bilateral": true,
+    "origine": "Face postérieure du sacrum, processus mamillaires lombaires, processus transverses thoraciques et processus articulaires cervicaux.",
+    "insertion": "Processus épineux des vertèbres situées 2 à 4 niveaux au-dessus.",
+    "action": "Stabilisation segmentaire de la colonne, extension, inclinaison et rotation controlatérale fines.",
+    "innervation": "Rameaux dorsaux des nerfs spinaux.",
+    "exercices": [
+      "Bird dog",
+      "Gainage",
+      "Superman",
+      "Hip hinge contrôlé"
+    ],
+    "modele3d": [
+      "Multifidus lumborum muscle",
+      "Multifidus thoracis muscle",
+      "Multifidus colli muscle"
+    ]
+  },
+  {
+    "id": "intercostaux_externes",
+    "nom": "Intercostaux externes",
+    "latin": "Musculi intercostales externi",
+    "systeme": "respiratoire",
+    "regions": [
+      "tronc"
+    ],
+    "bilateral": true,
+    "origine": "Bord inférieur de la côte supérieure.",
+    "insertion": "Bord supérieur de la côte sous-jacente (fibres obliques vers le bas et l'avant).",
+    "action": "Élèvent les côtes : muscles inspirateurs. Ils stabilisent la paroi thoracique.",
+    "innervation": "Nerfs intercostaux T1 à T11.",
+    "exercices": [
+      "Tout effort cardio (course, step, HIIT)",
+      "Travail de respiration"
+    ],
+    "modele3d": [
+      "External intercostal muscles"
+    ]
+  },
+  {
+    "id": "diaphragme",
+    "nom": "Diaphragme",
+    "latin": "Diaphragma",
+    "systeme": "respiratoire",
+    "regions": [
+      "tronc"
+    ],
+    "origine": "Processus xiphoïde (partie sternale), faces internes des cartilages des 6 dernières côtes (partie costale), corps vertébraux de L1 à L3 par les piliers (partie lombaire).",
+    "insertion": "Centre tendineux (centre phrénique).",
+    "action": "Principal muscle inspirateur : sa contraction abaisse le centre phrénique, augmente le volume du thorax et fait entrer l'air. Participe à la pression intra-abdominale (gainage).",
+    "innervation": "Nerf phrénique (C3-C5).",
+    "exercices": [
+      "Respiration diaphragmatique",
+      "Gainage avec respiration",
+      "Tout effort cardio"
+    ],
+    "modele3d": [
+      "Diaphragm"
+    ]
+  },
+  {
+    "id": "ilio_psoas",
+    "nom": "Ilio-psoas",
+    "latin": "Musculus iliopsoas (psoas major + iliacus)",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "hanche",
+      "colonne",
+      "tronc"
+    ],
+    "bilateral": true,
+    "origine": "Psoas : faces latérales des corps vertébraux et processus transverses de T12 à L5. Iliaque : fosse iliaque.",
+    "insertion": "Petit trochanter du fémur (tendon commun).",
+    "action": "Flexion de la hanche (principal fléchisseur), rotation latérale faible. Point fixe au fémur : flexion du tronc et antéversion du bassin, hyperlordose si trop raccourci.",
+    "innervation": "Nerf fémoral (iliaque) et rameaux de L1-L3 (psoas).",
+    "exercices": [
+      "Montées de genoux",
+      "Relevé de jambes",
+      "Fentes",
+      "Mountain climbers",
+      "Course"
+    ],
+    "modele3d": [
+      "Psoas major",
+      "Iliacus muscle"
+    ]
+  },
+  {
+    "id": "grand_fessier",
+    "nom": "Grand fessier",
+    "latin": "Musculus gluteus maximus",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "hanche"
+    ],
+    "bilateral": true,
+    "origine": "Face glutéale de l'ilium en arrière de la ligne glutéale postérieure, face postérieure du sacrum et du coccyx, ligament sacro-tubéral, fascia thoraco-lombaire.",
+    "insertion": "Tubérosité glutéale du fémur (fibres profondes) et tractus ilio-tibial (fibres superficielles).",
+    "action": "Extension et rotation latérale de la hanche. Fibres supérieures : abduction ; fibres inférieures : adduction. Redresse le tronc sur la cuisse (se relever d'un squat) et stabilise le genou via le tractus ilio-tibial.",
+    "innervation": "Nerf glutéal inférieur (L5-S2).",
+    "exercices": [
+      "Squat",
+      "Fentes",
+      "Hip thrust",
+      "Pont fessier",
+      "Soulevé de terre",
+      "Step-up",
+      "Burpees"
+    ],
+    "modele3d": [
+      "Gluteus maximus muscle"
+    ]
+  },
+  {
+    "id": "moyen_fessier",
+    "nom": "Moyen fessier",
+    "latin": "Musculus gluteus medius",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "hanche"
+    ],
+    "bilateral": true,
+    "origine": "Face glutéale de l'ilium, entre les lignes glutéales antérieure et postérieure.",
+    "insertion": "Face latérale du grand trochanter du fémur.",
+    "action": "Abduction de la hanche. Fibres antérieures : rotation médiale et flexion ; fibres postérieures : rotation latérale et extension. Stabilise le bassin en appui sur une jambe (empêche la chute du bassin du côté opposé).",
+    "innervation": "Nerf glutéal supérieur (L4-S1).",
+    "exercices": [
+      "Abductions latérales",
+      "Fentes latérales",
+      "Clam (coquillage)",
+      "Squat unipodal",
+      "Pas chassés",
+      "Monster walk avec élastique"
+    ],
+    "modele3d": [
+      "Gluteus medius muscle"
+    ]
+  },
+  {
+    "id": "petit_fessier",
+    "nom": "Petit fessier",
+    "latin": "Musculus gluteus minimus",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "hanche"
+    ],
+    "bilateral": true,
+    "origine": "Face glutéale de l'ilium, entre les lignes glutéales antérieure et inférieure.",
+    "insertion": "Face antérieure du grand trochanter du fémur.",
+    "action": "Abduction et rotation médiale de la hanche. Stabilise le bassin en appui unipodal, avec le moyen fessier.",
+    "innervation": "Nerf glutéal supérieur (L4-S1).",
+    "exercices": [
+      "Abductions latérales",
+      "Clam",
+      "Squat unipodal",
+      "Fentes latérales"
+    ],
+    "modele3d": [
+      "Gluteus minimus muscle"
+    ]
+  },
+  {
+    "id": "tenseur_fascia_lata",
+    "nom": "Tenseur du fascia lata",
+    "latin": "Musculus tensor fasciae latae",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "hanche",
+      "cuisse"
+    ],
+    "bilateral": true,
+    "origine": "Épine iliaque antéro-supérieure et partie antérieure de la crête iliaque.",
+    "insertion": "Tractus ilio-tibial, qui se termine sur le tubercule de Gerdy (condyle latéral du tibia).",
+    "action": "Flexion, abduction et rotation médiale de la hanche. Tend le fascia lata et stabilise le genou en extension.",
+    "innervation": "Nerf glutéal supérieur (L4-S1).",
+    "exercices": [
+      "Abductions latérales",
+      "Fentes latérales",
+      "Montées de genoux",
+      "Course"
+    ],
+    "modele3d": [
+      "Tensor fasciae latae"
+    ]
+  },
+  {
+    "id": "piriforme",
+    "nom": "Piriforme",
+    "latin": "Musculus piriformis",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "hanche"
+    ],
+    "bilateral": true,
+    "origine": "Face antérieure du sacrum (S2 à S4).",
+    "insertion": "Bord supérieur du grand trochanter du fémur.",
+    "action": "Rotation latérale de la hanche (hanche en extension), abduction de la hanche fléchie. Stabilise l'articulation coxo-fémorale.",
+    "innervation": "Rameaux de S1-S2.",
+    "exercices": [
+      "Clam",
+      "Rotations externes de hanche",
+      "Étirement du pigeon (mobilité)"
+    ],
+    "modele3d": [
+      "Piriformis muscle"
+    ]
+  },
+  {
+    "id": "droit_femoral",
+    "nom": "Droit fémoral (quadriceps)",
+    "latin": "Musculus rectus femoris",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "hanche",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Épine iliaque antéro-inférieure (tendon direct) et sillon supra-acétabulaire (tendon réfléchi).",
+    "insertion": "Base de la patella, puis tubérosité tibiale par le ligament patellaire (tendon commun du quadriceps).",
+    "action": "Extension du genou et flexion de la hanche (seul chef du quadriceps bi-articulaire).",
+    "innervation": "Nerf fémoral (L2-L4).",
+    "exercices": [
+      "Squat",
+      "Fentes",
+      "Step-up",
+      "Montées de genoux",
+      "Squat jump",
+      "Burpees"
+    ],
+    "modele3d": [
+      "Rectus femoris muscle"
+    ]
+  },
+  {
+    "id": "vaste_lateral",
+    "nom": "Vaste latéral (quadriceps)",
+    "latin": "Musculus vastus lateralis",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Ligne intertrochantérienne, grand trochanter, tubérosité glutéale et lèvre latérale de la ligne âpre du fémur.",
+    "insertion": "Bord latéral et base de la patella, puis tubérosité tibiale par le ligament patellaire.",
+    "action": "Extension du genou.",
+    "innervation": "Nerf fémoral (L2-L4).",
+    "exercices": [
+      "Squat",
+      "Fentes",
+      "Chaise contre le mur",
+      "Step-up",
+      "Squat sumo"
+    ],
+    "modele3d": [
+      "Vastus lateralis muscle"
+    ]
+  },
+  {
+    "id": "vaste_medial",
+    "nom": "Vaste médial (quadriceps)",
+    "latin": "Musculus vastus medialis",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Ligne intertrochantérienne et lèvre médiale de la ligne âpre du fémur.",
+    "insertion": "Bord médial et base de la patella, puis tubérosité tibiale par le ligament patellaire.",
+    "action": "Extension du genou. Ses fibres obliques inférieures (VMO) stabilisent la patella dans les derniers degrés d'extension.",
+    "innervation": "Nerf fémoral (L2-L4).",
+    "exercices": [
+      "Squat",
+      "Fentes",
+      "Extension de genou terminale",
+      "Step-up",
+      "Chaise"
+    ],
+    "modele3d": [
+      "Vastus medialis muscle"
+    ]
+  },
+  {
+    "id": "vaste_intermediaire",
+    "nom": "Vaste intermédiaire (quadriceps)",
+    "latin": "Musculus vastus intermedius",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "cuisse",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Deux tiers supérieurs des faces antérieure et latérale de la diaphyse fémorale.",
+    "insertion": "Base de la patella, puis tubérosité tibiale par le ligament patellaire.",
+    "action": "Extension du genou.",
+    "innervation": "Nerf fémoral (L2-L4).",
+    "exercices": [
+      "Squat",
+      "Fentes",
+      "Chaise contre le mur"
+    ],
+    "modele3d": [
+      "Vastus intermedius muscle"
+    ]
+  },
+  {
+    "id": "sartorius",
+    "nom": "Sartorius (couturier)",
+    "latin": "Musculus sartorius",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "hanche",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Épine iliaque antéro-supérieure.",
+    "insertion": "Face médiale de l'extrémité supérieure du tibia (patte d'oie).",
+    "action": "Flexion, abduction et rotation latérale de la hanche ; flexion et rotation médiale du genou (position du « tailleur »). Muscle le plus long du corps.",
+    "innervation": "Nerf fémoral (L2-L3).",
+    "exercices": [
+      "Montées de genoux",
+      "Fentes",
+      "Step-up",
+      "Jumping jacks"
+    ],
+    "modele3d": [
+      "Sartorius muscle"
+    ]
+  },
+  {
+    "id": "biceps_femoral",
+    "nom": "Biceps fémoral (ischio-jambiers)",
+    "latin": "Musculus biceps femoris",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "hanche",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Longue portion : tubérosité ischiatique. Courte portion : lèvre latérale de la ligne âpre du fémur.",
+    "insertion": "Tête de la fibula (et condyle latéral du tibia).",
+    "action": "Flexion du genou et rotation latérale du genou fléchi. La longue portion étend la hanche et participe à la rétroversion du bassin.",
+    "innervation": "Nerf sciatique : portion tibiale (longue portion) et fibulaire commune (courte portion), L5-S2.",
+    "exercices": [
+      "Soulevé de terre jambes tendues",
+      "Leg curl",
+      "Good morning",
+      "Pont fessier",
+      "Kettlebell swing",
+      "Fentes"
+    ],
+    "modele3d": [
+      "Long head of biceps femoris",
+      "Short head of biceps femoris"
+    ]
+  },
+  {
+    "id": "semi_tendineux",
+    "nom": "Semi-tendineux (ischio-jambiers)",
+    "latin": "Musculus semitendinosus",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "hanche",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Tubérosité ischiatique.",
+    "insertion": "Face médiale de l'extrémité supérieure du tibia (patte d'oie).",
+    "action": "Flexion du genou, rotation médiale du genou fléchi, extension de la hanche.",
+    "innervation": "Nerf sciatique, portion tibiale (L5-S2).",
+    "exercices": [
+      "Soulevé de terre jambes tendues",
+      "Leg curl",
+      "Pont fessier",
+      "Good morning",
+      "Nordic hamstring"
+    ],
+    "modele3d": [
+      "Semitendinosus muscle"
+    ]
+  },
+  {
+    "id": "semi_membraneux",
+    "nom": "Semi-membraneux (ischio-jambiers)",
+    "latin": "Musculus semimembranosus",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "cuisse",
+      "hanche",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Tubérosité ischiatique.",
+    "insertion": "Face postérieure du condyle médial du tibia.",
+    "action": "Flexion du genou, rotation médiale du genou fléchi, extension de la hanche.",
+    "innervation": "Nerf sciatique, portion tibiale (L5-S2).",
+    "exercices": [
+      "Soulevé de terre jambes tendues",
+      "Leg curl",
+      "Pont fessier",
+      "Good morning"
+    ],
+    "modele3d": [
+      "Semimembranosus muscle"
+    ]
+  },
+  {
+    "id": "grand_adducteur",
+    "nom": "Grand adducteur",
+    "latin": "Musculus adductor magnus",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "cuisse",
+      "hanche"
+    ],
+    "bilateral": true,
+    "origine": "Branche ischio-pubienne et tubérosité ischiatique.",
+    "insertion": "Ligne âpre du fémur (faisceau adducteur) et tubercule de l'adducteur sur le condyle médial du fémur (faisceau ischio-condylaire).",
+    "action": "Adduction de la hanche. Le faisceau ischio-condylaire participe à l'extension de la hanche (comme un ischio-jambier) ; le faisceau antérieur participe à la flexion.",
+    "innervation": "Nerf obturateur (L2-L4) et nerf sciatique (L4) pour le faisceau ischio-condylaire.",
+    "exercices": [
+      "Squat sumo",
+      "Fentes latérales",
+      "Adductions",
+      "Squat profond",
+      "Pas chassés"
+    ],
+    "modele3d": [
+      "Adductor magnus",
+      "(Adductor minimus)"
+    ]
+  },
+  {
+    "id": "long_adducteur",
+    "nom": "Long adducteur",
+    "latin": "Musculus adductor longus",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "hanche"
+    ],
+    "bilateral": true,
+    "origine": "Corps du pubis, sous le tubercule pubien.",
+    "insertion": "Tiers moyen de la lèvre médiale de la ligne âpre du fémur.",
+    "action": "Adduction, flexion et rotation médiale de la hanche.",
+    "innervation": "Nerf obturateur (L2-L4).",
+    "exercices": [
+      "Fentes latérales",
+      "Squat sumo",
+      "Adductions",
+      "Jumping jacks (retour des jambes)"
+    ],
+    "modele3d": [
+      "Adductor longus"
+    ]
+  },
+  {
+    "id": "gracile",
+    "nom": "Gracile (droit interne)",
+    "latin": "Musculus gracilis",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "cuisse",
+      "hanche",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Branche inférieure du pubis, près de la symphyse.",
+    "insertion": "Face médiale de l'extrémité supérieure du tibia (patte d'oie).",
+    "action": "Adduction de la hanche, flexion du genou et rotation médiale du genou fléchi.",
+    "innervation": "Nerf obturateur (L2-L3).",
+    "exercices": [
+      "Adductions",
+      "Fentes latérales",
+      "Squat sumo"
+    ],
+    "modele3d": [
+      "Gracilis muscle"
+    ]
+  },
+  {
+    "id": "gastrocnemien",
+    "nom": "Gastrocnémien (jumeaux)",
+    "latin": "Musculus gastrocnemius",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "jambe",
+      "genou"
+    ],
+    "bilateral": true,
+    "origine": "Chef médial : face postérieure du condyle médial du fémur. Chef latéral : face postérieure du condyle latéral du fémur.",
+    "insertion": "Tubérosité du calcanéus par le tendon calcanéen (tendon d'Achille), commun avec le soléaire.",
+    "action": "Flexion plantaire de la cheville (surtout genou tendu) et flexion du genou. Muscle propulseur de la course et des sauts.",
+    "innervation": "Nerf tibial (S1-S2).",
+    "exercices": [
+      "Mollets debout",
+      "Squat jump",
+      "Jumping jacks",
+      "Corde à sauter",
+      "Step",
+      "Course"
+    ],
+    "modele3d": [
+      "Lateral head of gastrocnemius",
+      "Medial head of gastrocnemius"
+    ]
+  },
+  {
+    "id": "soleaire",
+    "nom": "Soléaire",
+    "latin": "Musculus soleus",
+    "systeme": "muscles_profonds",
+    "regions": [
+      "jambe"
+    ],
+    "bilateral": true,
+    "origine": "Tête et tiers supérieur de la face postérieure de la fibula, ligne du soléaire et bord médial du tibia.",
+    "insertion": "Tubérosité du calcanéus par le tendon calcanéen (tendon d'Achille).",
+    "action": "Flexion plantaire de la cheville, même genou fléchi. Muscle postural : maintient la station debout.",
+    "innervation": "Nerf tibial (S1-S2).",
+    "exercices": [
+      "Mollets assis",
+      "Mollets genoux fléchis",
+      "Marche, course",
+      "Step"
+    ],
+    "modele3d": [
+      "Soleus muscle"
+    ]
+  },
+  {
+    "id": "tibial_anterieur",
+    "nom": "Tibial antérieur",
+    "latin": "Musculus tibialis anterior",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "jambe",
+      "pied"
+    ],
+    "bilateral": true,
+    "origine": "Condyle latéral et moitié supérieure de la face latérale du tibia, membrane interosseuse.",
+    "insertion": "Face médiale et plantaire du cunéiforme médial et base du 1er métatarsien.",
+    "action": "Flexion dorsale de la cheville et inversion du pied. Contrôle la pose du pied en excentrique à la marche.",
+    "innervation": "Nerf fibulaire profond (L4-L5).",
+    "exercices": [
+      "Marche sur les talons",
+      "Montées de genoux",
+      "Sauts (réception)",
+      "Dorsiflexions avec élastique"
+    ],
+    "modele3d": [
+      "Tibialis anterior muscle"
+    ]
+  },
+  {
+    "id": "long_fibulaire",
+    "nom": "Long fibulaire",
+    "latin": "Musculus fibularis longus (peroneus longus)",
+    "systeme": "muscles_superficiels",
+    "regions": [
+      "jambe",
+      "pied"
+    ],
+    "bilateral": true,
+    "origine": "Tête et deux tiers supérieurs de la face latérale de la fibula.",
+    "insertion": "Face plantaire du cunéiforme médial et base du 1er métatarsien (après être passé sous le pied).",
+    "action": "Éversion du pied et flexion plantaire. Stabilise la cheville latéralement (prévention de l'entorse) et soutient la voûte plantaire.",
+    "innervation": "Nerf fibulaire superficiel (L5-S1).",
+    "exercices": [
+      "Équilibre unipodal",
+      "Pas chassés",
+      "Sauts latéraux",
+      "Éversions avec élastique"
+    ],
+    "modele3d": [
+      "Fibularis longus muscle"
+    ]
+  }
+]

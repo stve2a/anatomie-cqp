@@ -1,0 +1,420 @@
+{
+ "groupes": {
+  "quadriceps": {
+   "nom": "Quadriceps",
+   "muscles": [
+    "droit_femoral",
+    "vaste_lateral",
+    "vaste_medial",
+    "vaste_intermediaire"
+   ]
+  },
+  "ischios": {
+   "nom": "Ischio-jambiers",
+   "muscles": [
+    "biceps_femoral",
+    "semi_tendineux",
+    "semi_membraneux"
+   ]
+  },
+  "grand_fessier": {
+   "nom": "Grand fessier",
+   "muscles": [
+    "grand_fessier"
+   ]
+  },
+  "moyen_fessier": {
+   "nom": "Moyen et petit fessiers",
+   "muscles": [
+    "moyen_fessier",
+    "petit_fessier",
+    "tenseur_fascia_lata"
+   ]
+  },
+  "adducteurs": {
+   "nom": "Adducteurs",
+   "muscles": [
+    "grand_adducteur",
+    "long_adducteur",
+    "gracile"
+   ]
+  },
+  "triceps_sural": {
+   "nom": "Triceps sural (mollet)",
+   "muscles": [
+    "gastrocnemien",
+    "soleaire"
+   ]
+  },
+  "tibial_anterieur": {
+   "nom": "Tibial antérieur",
+   "muscles": [
+    "tibial_anterieur"
+   ]
+  },
+  "ilio_psoas": {
+   "nom": "Ilio-psoas",
+   "muscles": [
+    "ilio_psoas"
+   ]
+  },
+  "droit_abdomen": {
+   "nom": "Grand droit de l'abdomen",
+   "muscles": [
+    "droit_abdomen"
+   ]
+  },
+  "obliques": {
+   "nom": "Obliques",
+   "muscles": [
+    "oblique_externe",
+    "oblique_interne"
+   ]
+  },
+  "transverse": {
+   "nom": "Transverse de l'abdomen",
+   "muscles": [
+    "transverse_abdomen"
+   ]
+  },
+  "erecteurs": {
+   "nom": "Érecteurs du rachis",
+   "muscles": [
+    "erecteurs_rachis",
+    "multifides"
+   ]
+  },
+  "grand_pectoral": {
+   "nom": "Grand pectoral",
+   "muscles": [
+    "grand_pectoral"
+   ]
+  },
+  "deltoide": {
+   "nom": "Deltoïde",
+   "muscles": [
+    "deltoide"
+   ]
+  },
+  "triceps": {
+   "nom": "Triceps brachial",
+   "muscles": [
+    "triceps_brachial"
+   ]
+  },
+  "biceps": {
+   "nom": "Biceps et brachial",
+   "muscles": [
+    "biceps_brachial",
+    "brachial",
+    "brachioradial"
+   ]
+  },
+  "grand_dorsal": {
+   "nom": "Grand dorsal",
+   "muscles": [
+    "grand_dorsal"
+   ]
+  },
+  "trapeze": {
+   "nom": "Trapèze",
+   "muscles": [
+    "trapeze"
+   ]
+  },
+  "rhomboides": {
+   "nom": "Rhomboïdes",
+   "muscles": [
+    "rhomboides"
+   ]
+  },
+  "dentele": {
+   "nom": "Dentelé antérieur",
+   "muscles": [
+    "dentele_anterieur"
+   ]
+  },
+  "coiffe": {
+   "nom": "Coiffe des rotateurs",
+   "muscles": [
+    "supra_epineux",
+    "infra_epineux",
+    "petit_rond",
+    "subscapulaire"
+   ]
+  }
+ },
+ "exercices": [
+  {
+   "id": "squat",
+   "nom": "Squat",
+   "description": "Debout, pieds largeur d'épaules : on fléchit hanches et genoux comme pour s'asseoir, puis on remonte.",
+   "principaux": [
+    "quadriceps",
+    "grand_fessier"
+   ],
+   "secondaires": [
+    "adducteurs",
+    "ischios",
+    "erecteurs"
+   ],
+   "azimut": 0,
+   "consigne": "Genoux dans l'axe des pieds, dos neutre, poids sur tout le pied. On souffle en remontant."
+  },
+  {
+   "id": "fente",
+   "nom": "Fente avant",
+   "description": "Un grand pas en avant, on descend le genou arrière vers le sol, puis on revient.",
+   "principaux": [
+    "quadriceps",
+    "grand_fessier"
+   ],
+   "secondaires": [
+    "ischios",
+    "moyen_fessier",
+    "adducteurs"
+   ],
+   "azimut": 0,
+   "consigne": "Genou avant au-dessus de la cheville, buste droit. Le moyen fessier stabilise le bassin."
+  },
+  {
+   "id": "pompe",
+   "nom": "Pompe",
+   "description": "En appui sur les mains et les pieds (ou les genoux), corps gainé, on fléchit les coudes puis on pousse.",
+   "principaux": [
+    "grand_pectoral",
+    "triceps",
+    "deltoide"
+   ],
+   "secondaires": [
+    "dentele",
+    "transverse",
+    "droit_abdomen"
+   ],
+   "azimut": 0,
+   "consigne": "Corps aligné de la tête aux pieds, coudes à environ 45° du corps. Option : sur les genoux ou mains surélevées."
+  },
+  {
+   "id": "planche",
+   "nom": "Gainage ventral (planche)",
+   "description": "En appui sur les avant-bras et les pointes de pieds, on tient la position, corps aligné.",
+   "principaux": [
+    "transverse",
+    "droit_abdomen",
+    "obliques"
+   ],
+   "secondaires": [
+    "deltoide",
+    "grand_fessier",
+    "grand_pectoral",
+    "quadriceps"
+   ],
+   "azimut": 0,
+   "consigne": "Contraction isométrique. Bassin ni trop haut ni creusé, on respire normalement."
+  },
+  {
+   "id": "crunch",
+   "nom": "Crunch (relevé de buste)",
+   "description": "Allongé sur le dos, genoux fléchis, on enroule le haut du buste vers le bassin.",
+   "principaux": [
+    "droit_abdomen"
+   ],
+   "secondaires": [
+    "obliques"
+   ],
+   "azimut": 0,
+   "consigne": "On enroule sans tirer sur la nuque. Déconseillé pendant la grossesse et en post-partum sans rééducation."
+  },
+  {
+   "id": "pont",
+   "nom": "Pont fessier",
+   "description": "Allongé sur le dos, pieds au sol, on monte le bassin en serrant les fessiers.",
+   "principaux": [
+    "grand_fessier",
+    "ischios"
+   ],
+   "secondaires": [
+    "erecteurs",
+    "adducteurs"
+   ],
+   "azimut": 180,
+   "consigne": "On monte jusqu'à l'alignement épaules-bassin-genoux, sans cambrer le bas du dos."
+  },
+  {
+   "id": "rowing",
+   "nom": "Rowing buste penché",
+   "description": "Buste penché en avant dos plat, on tire la barre ou les haltères vers le bas du ventre.",
+   "principaux": [
+    "grand_dorsal",
+    "rhomboides",
+    "trapeze"
+   ],
+   "secondaires": [
+    "biceps",
+    "deltoide",
+    "erecteurs"
+   ],
+   "azimut": 180,
+   "consigne": "On rapproche les omoplates, dos plat. Les érecteurs du rachis maintiennent le buste."
+  },
+  {
+   "id": "developpe",
+   "nom": "Développé épaules (militaire)",
+   "description": "Debout ou assis, on pousse la barre ou les haltères au-dessus de la tête.",
+   "principaux": [
+    "deltoide",
+    "triceps"
+   ],
+   "secondaires": [
+    "trapeze",
+    "dentele",
+    "transverse"
+   ],
+   "azimut": 0,
+   "consigne": "Gainage pour ne pas cambrer, on souffle en poussant."
+  },
+  {
+   "id": "curl",
+   "nom": "Curl biceps",
+   "description": "Bras le long du corps, on fléchit les coudes pour monter les haltères vers les épaules.",
+   "principaux": [
+    "biceps"
+   ],
+   "secondaires": [
+    "deltoide"
+   ],
+   "azimut": 0,
+   "consigne": "Coudes fixes près du corps, pas d'élan avec le dos."
+  },
+  {
+   "id": "kickback",
+   "nom": "Extension du triceps (kickback)",
+   "description": "Buste penché, coude fixe près du corps, on tend le bras vers l'arrière.",
+   "principaux": [
+    "triceps"
+   ],
+   "secondaires": [
+    "deltoide",
+    "grand_dorsal"
+   ],
+   "azimut": 180,
+   "consigne": "Seul l'avant-bras bouge. On peut aussi faire des dips sur un banc ou un step."
+  },
+  {
+   "id": "elevations",
+   "nom": "Élévations latérales",
+   "description": "Debout, haltères en main, on monte les bras sur les côtés jusqu'à l'horizontale.",
+   "principaux": [
+    "deltoide"
+   ],
+   "secondaires": [
+    "trapeze",
+    "coiffe"
+   ],
+   "azimut": 0,
+   "consigne": "Coudes légèrement fléchis, on ne monte pas plus haut que les épaules."
+  },
+  {
+   "id": "step",
+   "nom": "Montée sur step",
+   "description": "On monte sur la plateforme un pied après l'autre, puis on redescend.",
+   "principaux": [
+    "quadriceps",
+    "grand_fessier"
+   ],
+   "secondaires": [
+    "triceps_sural",
+    "ischios",
+    "moyen_fessier"
+   ],
+   "azimut": 0,
+   "consigne": "Pied entier posé au centre du step, on descend près de la plateforme."
+  },
+  {
+   "id": "knee_lift",
+   "nom": "Montée de genou (knee lift)",
+   "description": "Debout, on monte un genou vers la poitrine en alternant.",
+   "principaux": [
+    "ilio_psoas",
+    "quadriceps"
+   ],
+   "secondaires": [
+    "droit_abdomen",
+    "moyen_fessier"
+   ],
+   "azimut": -90,
+   "consigne": "Le droit fémoral, partie du quadriceps, est aussi fléchisseur de hanche."
+  },
+  {
+   "id": "mollets",
+   "nom": "Relevés de talons (mollets)",
+   "description": "Debout, on monte sur la pointe des pieds puis on redescend.",
+   "principaux": [
+    "triceps_sural"
+   ],
+   "secondaires": [
+    "tibial_anterieur"
+   ],
+   "azimut": 180,
+   "consigne": "Le tibial antérieur contrôle la descente et redresse la pointe du pied."
+  },
+  {
+   "id": "abduction",
+   "nom": "Abduction de hanche couché sur le côté",
+   "description": "Allongé sur le côté, jambe du dessus tendue, on la monte vers le plafond.",
+   "principaux": [
+    "moyen_fessier"
+   ],
+   "secondaires": [
+    "obliques"
+   ],
+   "azimut": 0,
+   "consigne": "On garde le bassin bien de profil, sans basculer en arrière."
+  },
+  {
+   "id": "superman",
+   "nom": "Superman (extension du dos)",
+   "description": "Allongé sur le ventre, on décolle légèrement bras et jambes du sol.",
+   "principaux": [
+    "erecteurs",
+    "grand_fessier"
+   ],
+   "secondaires": [
+    "ischios",
+    "trapeze",
+    "deltoide"
+   ],
+   "azimut": 180,
+   "consigne": "Mouvement de faible amplitude, regard vers le sol pour garder la nuque alignée."
+  },
+  {
+   "id": "russian",
+   "nom": "Rotation du buste (russian twist)",
+   "description": "Assis, buste incliné en arrière, on tourne le buste d'un côté puis de l'autre.",
+   "principaux": [
+    "obliques"
+   ],
+   "secondaires": [
+    "droit_abdomen",
+    "ilio_psoas",
+    "transverse"
+   ],
+   "azimut": 0,
+   "consigne": "Dos droit. Version plus facile : pieds au sol."
+  },
+  {
+   "id": "souleve",
+   "nom": "Soulevé de terre jambes tendues",
+   "description": "Jambes presque tendues, on bascule le buste en avant dos plat, puis on remonte.",
+   "principaux": [
+    "ischios",
+    "grand_fessier"
+   ],
+   "secondaires": [
+    "erecteurs"
+   ],
+   "azimut": 180,
+   "consigne": "Le mouvement vient de la hanche, dos plat. On sent l'étirement à l'arrière des cuisses."
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ce-0",
+  "theme": "nutrition",
+  "recto": "1 g de glucides apporte…",
+  "verso": "4 kcal"
+ },
+ {
+  "id": "ce-1",
+  "theme": "nutrition",
+  "recto": "1 g de lipides apporte…",
+  "verso": "9 kcal"
+ },
+ {
+  "id": "ce-2",
+  "theme": "nutrition",
+  "recto": "1 g de protéines apporte…",
+  "verso": "4 kcal"
+ },
+ {
+  "id": "ce-3",
+  "theme": "nutrition",
+  "recto": "1 g d'alcool apporte…",
+  "verso": "7 kcal (sans nutriment utile)"
+ },
+ {
+  "id": "ce-4",
+  "theme": "nutrition",
+  "recto": "Répartition conseillée de l'énergie (glucides / lipides / protéines)",
+  "verso": "Glucides 40-55 % · Lipides 35-40 % · Protéines 10-20 %"
+ },
+ {
+  "id": "ce-5",
+  "theme": "nutrition",
+  "recto": "Besoin en protéines d'un adulte peu actif",
+  "verso": "Environ 0,8 g par kg de poids et par jour"
+ },
+ {
+  "id": "ce-6",
+  "theme": "nutrition",
+  "recto": "Fibres recommandées par jour",
+  "verso": "Environ 30 g (fruits, légumes, légumineuses, céréales complètes)"
+ },
+ {
+  "id": "ce-7",
+  "theme": "nutrition",
+  "recto": "Boisson recommandée par jour (adulte peu actif)",
+  "verso": "Environ 1,5 L, plus en cas d'effort ou de chaleur"
+ },
+ {
+  "id": "ce-8",
+  "theme": "nutrition",
+  "recto": "Formule de l'IMC et seuils",
+  "verso": "Poids (kg) ÷ taille² (m) · normal 18,5-24,9 · surpoids 25-29,9 · obésité ≥ 30"
+ },
+ {
+  "id": "ce-9",
+  "theme": "nutrition",
+  "recto": "Vitamines liposolubles",
+  "verso": "A, D, E, K (les vitamines B et C sont hydrosolubles)"
+ },
+ {
+  "id": "ce-10",
+  "theme": "nutrition",
+  "recto": "Perte d'eau qui fait déjà baisser la performance",
+  "verso": "Environ 2 % du poids du corps"
+ },
+ {
+  "id": "ce-11",
+  "theme": "securite",
+  "recto": "Numéros d'urgence",
+  "verso": "15 SAMU · 18 pompiers · 17 police · 112 européen · 114 par SMS (sourds et malentendants)"
+ },
+ {
+  "id": "ce-12",
+  "theme": "securite",
+  "recto": "Les 3 actions face à un accident",
+  "verso": "Protéger · Alerter · Secourir"
+ },
+ {
+  "id": "ce-13",
+  "theme": "securite",
+  "recto": "Massage cardiaque chez l'adulte",
+  "verso": "100 à 120 compressions/min · 5 à 6 cm · 30 compressions / 2 insufflations · défibrillateur dès que possible"
+ },
+ {
+  "id": "ce-14",
+  "theme": "securite",
+  "recto": "Victime inconsciente qui respire",
+  "verso": "Position latérale de sécurité (PLS), alerter, surveiller"
+ },
+ {
+  "id": "ce-15",
+  "theme": "securite",
+  "recto": "Étouffement total",
+  "verso": "Jusqu'à 5 claques dans le dos, puis jusqu'à 5 compressions abdominales"
+ },
+ {
+  "id": "ce-16",
+  "theme": "securite",
+  "recto": "Signes d'un AVC",
+  "verso": "Visage paralysé · bras qui retombe · trouble de la parole → 15 immédiatement"
+ },
+ {
+  "id": "ce-17",
+  "theme": "physiologie",
+  "recto": "FC max estimée",
+  "verso": "220 − âge (estimation)"
+ },
+ {
+  "id": "ce-18",
+  "theme": "physiologie",
+  "recto": "Méthode de Karvonen",
+  "verso": "FC cible = FC repos + % × (FC max − FC repos)"
+ },
+ {
+  "id": "ce-19",
+  "theme": "physiologie",
+  "recto": "Débit cardiaque",
+  "verso": "Fréquence cardiaque × volume d'éjection systolique"
+ },
+ {
+  "id": "ce-20",
+  "theme": "physiologie",
+  "recto": "Anaérobie alactique",
+  "verso": "Phosphocréatine · effort maximal de quelques secondes (environ 6 à 10 s) · reconstitution en 2 à 3 min"
+ },
+ {
+  "id": "ce-21",
+  "theme": "physiologie",
+  "recto": "Anaérobie lactique",
+  "verso": "Glycolyse sans oxygène · efforts intenses d'environ 30 s à 2 min · ions H⁺ et lactate"
+ },
+ {
+  "id": "ce-22",
+  "theme": "physiologie",
+  "recto": "Aérobie",
+  "verso": "Glucides et lipides avec oxygène · efforts de plus de 2 à 3 min · déchets : CO₂ et eau"
+ },
+ {
+  "id": "ce-23",
+  "theme": "pedagogie",
+  "recto": "Une phrase musicale",
+  "verso": "32 temps = 4 « huit » · on démarre sur le top de la phrase"
+ },
+ {
+  "id": "ce-24",
+  "theme": "pedagogie",
+  "recto": "Tempo indicatif en step",
+  "verso": "Environ 118 à 128 BPM (plus lent que la LIA)"
+ },
+ {
+  "id": "ce-25",
+  "theme": "pedagogie",
+  "recto": "Protocole Tabata",
+  "verso": "8 × (20 s d'effort + 10 s de récupération) = 4 min"
+ },
+ {
+  "id": "ce-26",
+  "theme": "pedagogie",
+  "recto": "Low impact / high impact",
+  "verso": "Low : un pied toujours au sol · High : phase de vol (sauts)"
+ },
+ {
+  "id": "ce-27",
+  "theme": "pedagogie",
+  "recto": "Structure d'une séance",
+  "verso": "Échauffement (8 à 15 min) → corps de séance → retour au calme"
+ },
+ {
+  "id": "ce-28",
+  "theme": "pedagogie",
+  "recto": "Méthodes de construction chorégraphique",
+  "verso": "Linéaire (freestyle) · add-on (ajout) · pyramide (réduction) · holding pattern (mouvement d'attente)"
+ },
+ {
+  "id": "ce-29",
+  "theme": "pedagogie",
+  "recto": "Évaluer l'intensité en cours",
+  "verso": "Échelle de Borg · test de la parole · fréquence cardiaque · observation"
+ },
+ {
+  "id": "ce-30",
+  "theme": "reglementation",
+  "recto": "Carte professionnelle d'éducateur sportif",
+  "verso": "Obligatoire pour encadrer contre rémunération · déclaration au SDJES · renouvellement tous les 5 ans"
+ },
+ {
+  "id": "ce-31",
+  "theme": "reglementation",
+  "recto": "Obligatoire dans un établissement d'APS",
+  "verso": "Trousse de secours + moyen d'alerter les secours + affichage (diplômes, cartes pro, urgences, assurance)"
+ },
+ {
+  "id": "ce-32",
+  "theme": "reglementation",
+  "recto": "Obligation de l'instructeur en sécurité",
+  "verso": "Obligation de moyens : tout mettre en œuvre pour la sécurité"
+ },
+ {
+  "id": "ce-33",
+  "theme": "entrainement",
+  "recto": "Recommandations OMS pour les adultes",
+  "verso": "150 à 300 min d'activité modérée (ou 75 à 150 min intense) par semaine + renforcement 2 jours par semaine"
+ },
+ {
+  "id": "ce-34",
+  "theme": "entrainement",
+  "recto": "Répétitions selon l'objectif",
+  "verso": "Force : 1 à 5 · volume musculaire : 6 à 12 · endurance de force : 15 et plus"
+ },
+ {
+  "id": "ce-35",
+  "theme": "entrainement",
+  "recto": "Principes d'entraînement",
+  "verso": "Surcharge progressive · spécificité · individualisation · réversibilité · récupération"
+ }
+]

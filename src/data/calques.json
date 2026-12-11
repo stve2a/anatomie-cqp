@@ -1,0 +1,11 @@
+[
+  { "id": "peau", "nom": "Peau", "couleur": "#d9b38c", "visible": false, "opacite": 0.45 },
+  { "id": "muscles_superficiels", "nom": "Muscles superficiels", "couleur": "#b8372b", "visible": true, "opacite": 1 },
+  { "id": "muscles_profonds", "nom": "Muscles profonds", "couleur": "#8a2a21", "visible": true, "opacite": 1 },
+  { "id": "squelette", "nom": "Squelette", "couleur": "#efe9dc", "visible": true, "opacite": 1 },
+  { "id": "articulations", "nom": "Articulations et ligaments", "couleur": "#a9c7d8", "visible": false, "opacite": 1 },
+  { "id": "organes", "nom": "Organes", "couleur": "#c97b63", "visible": false, "opacite": 1 },
+  { "id": "cardio", "nom": "Système cardio-vasculaire", "couleur": "#c0262d", "visible": false, "opacite": 1 },
+  { "id": "respiratoire", "nom": "Système respiratoire", "couleur": "#e9a3a8", "visible": false, "opacite": 1 },
+  { "id": "nerveux", "nom": "Système nerveux", "couleur": "#e9d46a", "visible": false, "opacite": 1 }
+]
