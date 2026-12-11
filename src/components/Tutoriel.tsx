@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useAtlas } from '../store/atlas'
 import { structuresParId } from '../lib/anatomie'
+import { dejaInstalle, explicationInstallation } from '../lib/installation'
 
 const CLE = 'anatomie-cqp-tuto'
 export function tutoFait(): boolean {
@@ -45,7 +46,8 @@ const ETAPES: Etape[] = [
   { cible: 'recherche', titre: 'La recherche', texte: 'Tapez « biceps » dans la barre de recherche, puis choisissez « Biceps brachial ».', fini: (e) => e.selection?.cle === 'biceps_brachial' },
   { cible: 'outils', titre: 'Retrouver la vue', texte: 'Ce bouton recentre le corps si vous êtes perdu. Et si vous masquez des structures ou changez les calques, un bouton « Affichage par défaut » apparaît en haut pour tout remettre comme au départ.', bouton: 'Suivant' },
   { cible: 'nav', titre: 'Révision et Progrès', texte: '« Révision » : quiz sur le corps en 3D, « Quels muscles travaillent ? », QCM d\'anatomie et cartes mémoire. « Progrès » : vos scores, vos points faibles, le compte à rebours jusqu\'à l\'examen et l\'objectif du jour.', bouton: 'Suivant' },
-  { cible: 'nav', titre: 'L\'onglet Examen', texte: 'Examen blanc en conditions réelles, questions sur toutes les matières, muscles des exercices, cartes « chiffres et repères », métronome pour travailler les BPM et les phrases de 32 temps, modèle pour le dossier des 6 séances, et préparation des oraux.', bouton: 'C\'est parti !' },
+  { cible: 'nav', titre: 'L\'onglet Examen', texte: 'Examen blanc en conditions réelles, questions sur toutes les matières, muscles des exercices, cartes « chiffres et repères », métronome pour travailler les BPM et les phrases de 32 temps, modèle pour le dossier des 6 séances, et préparation des oraux.', bouton: 'Suivant' },
+  ...(dejaInstalle ? [] : [{ titre: '📱 Comme une application', texte: explicationInstallation() + ' Vous retrouverez cette explication dans « À propos ».', bouton: 'C\'est parti !' }]),
 ]
 
 export default function Tutoriel() {

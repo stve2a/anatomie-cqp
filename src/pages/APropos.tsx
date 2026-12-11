@@ -1,4 +1,5 @@
 import { relancerTuto } from '../components/Tutoriel'
+import Installation from '../components/Installation'
 
 export default function APropos() {
   return (
@@ -12,6 +13,8 @@ export default function APropos() {
         <button type="button" onClick={() => { relancerTuto(); location.hash = 'atlas' }} className="min-h-12 rounded-2xl bg-cyan-500 px-5 font-semibold text-slate-950">
           Revoir le guide de découverte
         </button>
+
+        <Installation />
 
         <section>
           <h2 className="mb-2 text-lg font-semibold text-white">Mode d'emploi rapide</h2>
