@@ -227,6 +227,7 @@ function Controleur(props: SceneProps & { fichiersActifs: string[]; reg: Registr
   const faite = useRef(0)
   const idVu = useRef(0)
   const debutDemande = useRef(0)
+  const tailleVue = useRef({ w: 0, h: 0 })
   const propsRef = useRef(props)
   propsRef.current = props
 
@@ -251,9 +252,14 @@ function Controleur(props: SceneProps & { fichiersActifs: string[]; reg: Registr
     const largeur = Math.abs(Math.cos(az)) * dim.x + Math.abs(Math.sin(az)) * dim.z
     const profondeur = Math.abs(Math.sin(az)) * dim.x + Math.abs(Math.cos(az)) * dim.z
     const hauteur = dim.y * Math.abs(Math.sin(pol)) + profondeur * Math.abs(Math.cos(pol))
-    const dist = Math.max(hauteur / 2 / tanV, largeur / 2 / tanH, 0.15) * (serre ? 1.2 : 1.08) + profondeur / 2
-    const pos = new THREE.Vector3().setFromSphericalCoords(dist, pol, az).add(centre)
-    c.setLookAt(pos.x, pos.y, pos.z, centre.x, centre.y, centre.z, true)
+    // Le haut de la zone 3D est couvert par la barre de recherche : on cadre dans la partie libre en dessous.
+    const f = Math.min(0.3, 120 / Math.max(size.height, 1))
+    const dPlan = Math.max(hauteur / 2 / (tanV * (1 - f)), largeur / 2 / tanH, 0.15) * (serre ? 1.2 : 1.08)
+    const dist = dPlan + profondeur / 2
+    const cible = centre.clone()
+    cible.y += f * tanV * dPlan * Math.sin(pol)
+    const pos = new THREE.Vector3().setFromSphericalCoords(dist, pol, az).add(cible)
+    c.setLookAt(pos.x, pos.y, pos.z, cible.x, cible.y, cible.z, true)
   }
 
   useEffect(() => {
@@ -261,7 +267,11 @@ function Controleur(props: SceneProps & { fichiersActifs: string[]; reg: Registr
     const c = ref.current
     if (!d || !c) return
     // Une même demande est refaite si la zone 3D change de taille juste après (ouverture de la fiche).
-    if (faite.current === d.id && performance.now() - debutDemande.current > 900) return
+    // ou si elle change nettement (ouverture / fermeture du panneau des calques).
+    const t = tailleVue.current
+    const grosChangement = t.w > 0 && (Math.abs(size.height - t.h) / t.h > 0.15 || Math.abs(size.width - t.w) / t.w > 0.15)
+    tailleVue.current = { w: size.width, h: size.height }
+    if (faite.current === d.id && !grosChangement && performance.now() - debutDemande.current > 900) return
     if (faite.current !== d.id && idVu.current !== d.id) { idVu.current = d.id; debutDemande.current = performance.now() }
     if (d.type === 'global') {
       const b = boiteDe(reg.items.filter((m) => m.calque === 'squelette')) ?? new THREE.Box3(new THREE.Vector3(-0.35, 0, -0.15), new THREE.Vector3(0.35, 1.72, 0.15))
