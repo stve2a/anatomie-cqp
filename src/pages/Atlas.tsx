@@ -190,7 +190,7 @@ export default function Atlas() {
         />
       </div>
 
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-20 flex items-start gap-2 p-3">
+      <div data-cadre-haut className="pointer-events-none absolute inset-x-0 top-0 z-20 flex items-start gap-2 p-3">
         <div data-tuto="recherche" className="pointer-events-auto flex-1 md:flex-none"><Recherche /></div>
         <button
           type="button"
@@ -206,7 +206,7 @@ export default function Atlas() {
       {panneau && <PanneauCalques onFermer={() => setPanneau(false)} />}
       <Tutoriel />
 
-      <div data-tuto="outils" className="absolute left-3 top-20 z-10 flex flex-col gap-2">
+      <div data-tuto="outils" data-cadre-haut className="absolute left-3 top-20 z-10 flex flex-col gap-2">
         <button type="button" title="Recentrer la caméra" aria-label="Recentrer le corps" onClick={() => st.demanderCamera({ type: 'global', azimut: 0 })} className="touch-btn grid place-items-center rounded-2xl border border-slate-700 bg-slate-900/90 text-white">
           <Icone d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5" />
         </button>
@@ -222,7 +222,7 @@ export default function Atlas() {
       )}
 
       <div className={`absolute inset-x-0 bottom-0 z-10 p-3 ${sel ? 'hidden md:block md:right-[24rem]' : ''}`}>
-        <div data-tuto="vues" className="scrollbar-thin flex gap-2 overflow-x-auto pb-1">
+        <div data-tuto="vues" data-cadre-bas className="scrollbar-thin flex gap-2 overflow-x-auto pb-1">
           {VUES_GLOBALES.map((v) => (
             <button key={v.id} type="button" onClick={() => st.demanderCamera({ type: 'global', azimut: v.azimut })} className="h-11 shrink-0 rounded-full bg-slate-100 px-4 text-sm font-semibold text-slate-900">
               {v.nom}

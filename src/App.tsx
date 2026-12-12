@@ -5,6 +5,7 @@ const Revision = lazy(() => import('./pages/Revision'))
 const Examen = lazy(() => import('./pages/Examen'))
 const Progression = lazy(() => import('./pages/Progression'))
 const APropos = lazy(() => import('./pages/APropos'))
+const Stats = lazy(() => import('./pages/Stats'))
 
 const PAGES = [
   { id: 'atlas', nom: 'Atlas 3D', icone: 'M12 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 10h12M12 10v6M8 22l4-6 4 6' },
@@ -30,6 +31,13 @@ export default function App() {
   const aller = (p: Page) => {
     setPage(p)
     try { history.replaceState(null, '', '#' + p) } catch { location.hash = p }
+  }
+  if (location.hash === '#stats') {
+    return (
+      <div className="h-dvh bg-slate-950 pt-[env(safe-area-inset-top)] text-slate-100">
+        <Suspense fallback={<p className="p-6 text-slate-400">Chargement…</p>}><Stats /></Suspense>
+      </div>
+    )
   }
   return (
     <div className="flex h-dvh flex-col bg-slate-950 pt-[env(safe-area-inset-top)] text-slate-100 md:flex-col-reverse">

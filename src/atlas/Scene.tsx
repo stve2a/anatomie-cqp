@@ -253,11 +253,24 @@ function Controleur(props: SceneProps & { fichiersActifs: string[]; reg: Registr
     const profondeur = Math.abs(Math.sin(az)) * dim.x + Math.abs(Math.cos(az)) * dim.z
     const hauteur = dim.y * Math.abs(Math.sin(pol)) + profondeur * Math.abs(Math.cos(pol))
     // Le haut de la zone 3D est couvert par la barre de recherche : on cadre dans la partie libre en dessous.
-    const f = Math.min(0.3, 120 / Math.max(size.height, 1))
-    const dPlan = Math.max(hauteur / 2 / (tanV * (1 - f)), largeur / 2 / tanH, 0.15) * (serre ? 1.2 : 1.08)
+    // (et le bas par la rangée des vues) : on mesure ces bandeaux et on cadre dans l'espace libre entre les deux.
+    const zone = gl.domElement.getBoundingClientRect()
+    const H = Math.max(zone.height, 1)
+    let haut = 0, bas = 0
+    document.querySelectorAll('[data-cadre-haut]').forEach((el) => {
+      const r = el.getBoundingClientRect()
+      if (r.height > 0 && r.top < zone.top + H / 2) haut = Math.max(haut, r.bottom - zone.top + 8)
+    })
+    document.querySelectorAll('[data-cadre-bas]').forEach((el) => {
+      const r = el.getBoundingClientRect()
+      if (r.height > 0 && r.bottom > zone.top + H / 2 && r.top < zone.bottom) bas = Math.max(bas, zone.bottom - r.top + 4)
+    })
+    const ft = Math.min(0.4, Math.max(0, haut / H))
+    const fb = Math.min(0.25, Math.max(0, bas / H))
+    const dPlan = Math.max(hauteur / 2 / (tanV * (1 - ft - fb)), largeur / 2 / tanH, 0.15) * (serre ? 1.2 : 1.08)
     const dist = dPlan + profondeur / 2
     const cible = centre.clone()
-    cible.y += f * tanV * dPlan * Math.sin(pol)
+    cible.y += (ft - fb) * tanV * dPlan * Math.sin(pol)
     const pos = new THREE.Vector3().setFromSphericalCoords(dist, pol, az).add(cible)
     c.setLookAt(pos.x, pos.y, pos.z, cible.x, cible.y, cible.z, true)
   }
